@@ -1,0 +1,1 @@
+Hi there! We are currently **_not_** using GitHub's Wiki feature. Please head on over to our website to view Give's **[documentation](http://givewp.com/documentation)** & **[support](http://givewp.com/support)**. 
