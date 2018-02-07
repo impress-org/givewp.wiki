@@ -1,8 +1,17 @@
+## Table of Contents
+
+* [[Overview|Git Communication Standards]]
+* [[Prefixes|Prefixes]]
+* [[Issues|Issues]]
+* [[Commit Messages|Commit Messages]]
+* [[Pull Requests|Pull Requests]]
+
+## Overview
 
 The purpose of these guidelines is to standardize Git communication throughout a team of developers with the following benefits:
 
-- Better indication of the type and scope of changes affecting a project over time.
-- Improved clarity of the relationship between issues, commit messages, and pull requests.
+- Better indication of the type and scope of changes through the use of [[prefixes|Prefixes]].
+- Improved clarity of the relationship between [[issues|Issues]], [[commit messages|Commit Messages]], and [[pull requests|Pull Requests]].
 - Faster comprehension of changes without having to dig into the code.
 - Reduced difficulty of naming things through formal guidelines.
 - More granular version control in the event that changes need reverted.
