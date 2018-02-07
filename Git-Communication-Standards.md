@@ -6,6 +6,7 @@
 * [[Commit Messages|Commit Messages]]
 * [[Pull Requests|Pull Requests]]
 * [[Slack|Slack]]
+* [[Appendix|Appendix]]
 
 ## Overview
 
