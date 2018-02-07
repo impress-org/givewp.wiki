@@ -1,6 +1,6 @@
 ### Git Communication
 
-* [[Overview|Git Communication Standards Overview]]
+* [[Overview|Git Communication Standards]]
 * [[Prefixes|Prefixes]]
 * [[Issues|Issues]]
 * [[Commit Messages|Commit Messages]]
