@@ -29,7 +29,7 @@ Each issue should include a prefix with `type` and `scope` followed by a `subjec
 
 ## Roles & Capabilities
 
-- **Support/Marketing/Contributors**
+- **Support/Marketing/Community**
     - Add issue
 - **Development**
     - Add issue
