@@ -15,16 +15,6 @@ Each issue, commit message, and pull request should include a prefix that commun
 - `style(payments-query):` - Signals that code style (e.g. whitespace) within the `Payments_Query` class is affected. 
 - `fix:` - Signals that a bug exists but the `scope` of the problem is unknown. Note the unknown `scope` has been omitted.
 
-## Benefits
-
-The use of consistent prefixes that define `type` and `scope` of change will benefit the team in the following contexts:
-
-- **Issues** - Prefixing issues immediately signals the type of change being proposed and which part of the project it affects.
-- **Commits** - Prefixing commits logically groups together changes and makes the commit history easier to scan and understand, especially during code reviews and debug sessions.
-- **Pull Requests** - Prefixing pull requests again signals the type of change being merged and which part of the project it affects.
-
-The idea is that when a developer encounters a prefix such as `build(webpack)` or `doc(donors-query)`, they will know exactly what type of change to expect without having to dig into the details.
-
 ## Defining `type` 
 
 The `type` of change within the prefix is always required. For consistency, the available types to choose from are limited to the following:
