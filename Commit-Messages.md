@@ -11,7 +11,7 @@ The issue was resolved by...
 
 Each commit message should follow the format above with blank lines clearly separating subject line and body.
 
-## Commit Message Subject Line Examples
+## Examples
 
 - ``build(webpack): set `sourcemap: true` in UglifyJS plugin``
 - ``doc(donors-query): add missing `@since` tags throughout class``
