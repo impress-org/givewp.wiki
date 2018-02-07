@@ -2,7 +2,7 @@
 
 `{type}({scope}):`
 
-Each issue, commit message, and pull request should include a prefix that communicates `type` and `scope`. The prefix begins with `type` in lowercase followed by `scope` wrapped in parentheses and ends with a colon.
+Each issue, commit message, and pull request should include a prefix that communicates `type` and `scope` of change. The lowercase prefix begins with `type` followed by `scope` wrapped in parentheses and ends with a colon.
 
 - `type` - Required. Describes the nature of the change associated with an issue, commit, or pull request.
 - `scope` - Recommended. Specifies the location of the change within the project. Format in kebab-case if `scope` requires multiple words (lowercase words separated by a `-`).
