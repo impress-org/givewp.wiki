@@ -5,3 +5,4 @@
 * [[Issues|Issues]]
 * [[Commit Messages|Commit Messages]]
 * [[Pull Requests|Pull Requests]]
+* [[Slack|Slack]]
