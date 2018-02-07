@@ -1,4 +1,4 @@
-### Git Communication
+### Git Communication Standards
 
 * [[Overview|Git Communication Standards]]
 * [[Prefixes|Prefixes]]
