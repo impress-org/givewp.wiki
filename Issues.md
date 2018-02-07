@@ -1,10 +1,10 @@
-## Format
+## Issue Format
 
 `{type}({scope}): {subject line}`
 
 Each issue should include a prefix that communicates `type` and `scope` followed by a `subject line` .
 
-## Examples
+## Example Issue Titles
 
 - `build(webpack): add sourcemap support` 
 - `doc(donors-query): improve clarity of DocBlocks`
