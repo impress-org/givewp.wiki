@@ -5,7 +5,7 @@
 Each issue, commit message, and pull request should include a prefix that communicates `type` and `scope`. The prefix begins with `type` in lowercase followed by `scope` wrapped in parentheses and ends with a colon.
 
 - `type` - Required. Describes the nature of the change associated with an issue, commit, or pull request.
-- `scope` - Recommended. Specifies the location of the change within the overall project.
+- `scope` - Recommended. Specifies the location of the change within the overall project. Format `scope` in kebab-case if it requires multiple words (lowercase words separated by a `-`).
 
 ## Examples
 
@@ -42,16 +42,16 @@ The `type` of change within the prefix is always required. For consistency, the 
 
 ## Defining `scope` 
 
-The `scope` of change within the prefix is optional but highly encouraged. `scope` can be anything specifying the location of the change.
+The `scope` of change within the prefix is optional but encouraged. `scope` can be anything specifying the location of the change. Use the guidelines below to determine `scope`.
 
-1. To determine `scope` of PHP changes, slugify the name of the subpackage to which your change applies.
+1. **PHP Changes** - Slugify the name of the subpackage to which your change applies.
     - If the package is `Give/Emails`, then the scope is `emails`.
-    - If the packge is `Plugin/Some_Package`, then the scope is `some-package`.
-2. To determine `scope` of CSS or JS changes, slugify the CSS or JS module. Omit any project prefixes such as `give`.
-    - If the CSS component is `give-blank-slate`, then the scope is `blank-slate`.
+    - If the package is `Plugin/Some_Package`, then the scope is `some-package`.
+2. **CSS/JS Changes** - Slugify the CSS or JS module. Omit any project prefixes such as `give`.
+    - If the CSS module is `give-blank-slate`, then the scope is `blank-slate`.
     - If the JS module contains a class named `GiveDonor`, then the scope is `donor`.
-3. When none of the above are relevant, slugify the filename.
+3. **File-specific Changes** - When none of the above are relevant, slugify the filename.
     - If the filename is `admin-widgets.js`, then the scope is `admin-widgets`.
-4. Finally, if the changes in question don't fit neatly into a single scope, don't stress about it. Just leave the scope out of the prefix.
+4. **Broad Scope Changes** - Finally, if the changes in question don't fit neatly into a single scope, don't stress about it. Just leave the `scope` out of the prefix.
 
 Remember the goal is to group similar commits together and make them easier to scan in a commit log, on GitHub, or within Slack. So the actual name of the `scope` isn't as important as the consistency with which we use it over time.
