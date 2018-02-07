@@ -1,10 +1,10 @@
-## Issue Format
+## Format
 
 `{type}({scope}): {subject line}`
 
 Each issue should include a prefix with `type` and `scope` followed by a `subject line`.
 
-## Example Issue Titles
+## Examples
 
 - `build(webpack): set `sourcemap: true` in UglifyJS plugin` 
 - `doc(donors-query): improve clarity of DocBlocks`
