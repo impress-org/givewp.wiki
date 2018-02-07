@@ -24,7 +24,7 @@ Each issue should include a prefix with `type` and `scope` followed by a `subjec
 ## DO NOT
 
 1. Do not end titles or subject lines with a period.
-2. Do not exceed 72 characters in your titles, subject lines, or body text.
+2. Do not exceed 72 characters in your issue title.
 3. Do not include multiple goals in a single issue.
 
 ## Roles & Capabilities
