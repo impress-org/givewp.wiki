@@ -6,10 +6,10 @@ Each issue should include a prefix with `type` and `scope` followed by a `subjec
 
 ## Example Issue Titles
 
-- `build(webpack): add sourcemap support` 
+- `build(webpack): set `sourcemap: true` in UglifyJS plugin` 
 - `doc(donors-query): improve clarity of DocBlocks`
 - `feat(reports): add summary report for all forms`
-- `style(payments-query): correct indentation`
+- `style(payments-query): format class according to WPCS`
 - `fix: prevent white screen after donation` 
 
 ## DO
