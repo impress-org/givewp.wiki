@@ -6,7 +6,7 @@ New to GiveWP? Our [Readme](https://github.com/WordImpress/Give/blob/master/READ
 
 ## [Contribution Guidelines](https://github.com/WordImpress/Give/blob/master/CONTRIBUTING.md)
 
-Our [Contribution Guidelines](Give/CONTRIBUTING.md) ensure that contributors and team members alike follow consistent workflows that make open-source collaboration as seamless as possible.
+Our [Contribution Guidelines](https://github.com/WordImpress/Give/blob/master/CONTRIBUTING.md) ensure that contributors and team members alike follow consistent workflows that make open-source collaboration as seamless as possible.
 
 ## [[Git Communication Standards|Git Communication Standards]]
 
