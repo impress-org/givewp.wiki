@@ -25,7 +25,7 @@ Use [Slack Message Threads](https://get.slack.help/hc/en-us/articles/11500076992
 
 - Avoid polluting the main channel with conversation that only affects a specific change.
 - Use the ["Send to Channel"](https://get.slack.help/hc/en-us/articles/115000769927-Message-threads#send-a-reply-to-the-entire-channel) option sparingly to keep the main channel clear of distractions.
-- Document any decisions in the relevant GitHub issue or pull request.
+- When a decision is made, document it in the relevant GitHub issue or pull request.
 
 ## Calls
 
