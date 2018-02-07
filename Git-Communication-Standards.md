@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [[Overview|Git Communication Standards]]
+* [Overview](#overview)
 * [[Prefixes|Prefixes]]
 * [[Issues|Issues]]
 * [[Commit Messages|Commit Messages]]
