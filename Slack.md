@@ -3,7 +3,7 @@ Nearly all team communication happens in either Slack or GitHub. Each issue, com
 - **Slack** - Best used for temporary discussion of details that require back-and-forth conversation before arriving at a conclusion.
 - **GitHub** - Best used for proposing or documenting concrete changes with long-term value. 
 
-*Rule of Thumb: If a discussion will be valuable a week from today, make sure it is documented in GitHub.*
+*Rule of Thumb: If a discussion will be valuable a week from today, document it in GitHub.*
 
 ## Channel Discussion
 
