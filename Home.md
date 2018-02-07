@@ -1,6 +1,6 @@
 Welcome to the GiveWP Development Wiki where you'll find resources to contribute to and extend GiveWP.
 
-## [About Give](https://github.com/WordImpress/Give/blob/master/README.md)
+## [About GiveWP](https://github.com/WordImpress/Give/blob/master/README.md)
 
 New to GiveWP? Our [Readme](https://github.com/WordImpress/Give/blob/master/README.md) provides a high-level overview of the plugin with installation instructions to get GiveWP up and running on your WordPress site.
 
