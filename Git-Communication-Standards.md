@@ -1,5 +1,5 @@
 
-The purpose of these guidelines is to standardize communication throughout a team of developers with the following benefits:
+The purpose of these guidelines is to standardize Git communication throughout a team of developers with the following benefits:
 
 - Better indication of the type and scope of changes affecting a project over time.
 - Improved clarity of the relationship between issues, commit messages, and pull requests.
