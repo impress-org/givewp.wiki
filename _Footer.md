@@ -1,0 +1,1 @@
+This Wiki is focused on GiveWP development. For help using our WordPress plugin, head over to our website where you'll find [Plugin Documentation](http://givewp.com/documentation) and [Support](http://givewp.com/support). 
