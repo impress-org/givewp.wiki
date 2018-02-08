@@ -25,7 +25,7 @@ Use [Slack Message Threads](https://get.slack.help/hc/en-us/articles/11500076992
 
 - Avoid polluting the main channel with conversation that only affects a specific change.
 - Use the ["Send to Channel"](https://get.slack.help/hc/en-us/articles/115000769927-Message-threads#send-a-reply-to-the-entire-channel) option sparingly to keep the main channel clear of distractions.
-- When a decision is made, document it in the relevant GitHub issue or pull request.
+- When a decision is made, document it in the relevant GitHub issue or pull request and tag any team members who were involved.
 
 ## Calls
 
@@ -40,7 +40,7 @@ Use [Slack Calls](https://get.slack.help/hc/en-us/articles/115003498363) to:
 - Describe the goal of the call in your request so the other developer knows what to expect.
 - Include relevant links to issues, commits, or pull requests that will be referenced in the call.
 - On a call with three or more participants, be sure to mute oneself when not speaking.
-- After the call, document any decisions in the relevant GitHub issue or pull request. Do not just summarize the call in Slack where it will get lost.
+- After the call, document any decisions in the relevant GitHub issue or pull request and tag any team members who were involved. Do not just summarize the call in Slack where it will get lost.
 
 **Example call request:**
 > @devinwalker can we do a call to discuss the role of `README.md` as described in https://github.com/WordImpress/Give/issues/2781?
