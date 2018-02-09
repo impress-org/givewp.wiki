@@ -27,6 +27,16 @@ Use [Slack Message Threads](https://get.slack.help/hc/en-us/articles/11500076992
 - Use the ["Send to Channel"](https://get.slack.help/hc/en-us/articles/115000769927-Message-threads#send-a-reply-to-the-entire-channel) option sparingly to keep the main channel clear of distractions.
 - When a decision is made, document it in the relevant GitHub issue or pull request and tag any team members who were involved.
 
+### Chat Summary Template
+
+Use this template when summarizing a Slack chat in GitHub.
+
+> **Slack Chat Summary**  
+>  
+> Participants: @devinwalker, @ravinderk  
+> Topic: {the purpose for the chat}  
+> Result: {decisions, next steps, etc.}
+
 ## Calls
 
 Use [Slack Calls](https://get.slack.help/hc/en-us/articles/115003498363) to:
@@ -42,8 +52,19 @@ Use [Slack Calls](https://get.slack.help/hc/en-us/articles/115003498363) to:
 - On a call with three or more participants, be sure to mute oneself when not speaking.
 - After the call, document any decisions in the relevant GitHub issue or pull request and tag any team members who were involved. Do not just summarize the call in Slack where it will get lost.
 
-**Example call request:**
+### Example Call Request
+
 > @devinwalker can we do a call to discuss the role of `README.md` as described in https://github.com/WordImpress/Give/issues/2781?
+
+### Call Summary Template
+
+Use this template when summarizing a Slack call in GitHub.
+
+> **Slack Call Summary**  
+>  
+> Participants: @devinwalker, @ravinderk  
+> Topic: {the purpose for the call}  
+> Result: {decisions, next steps, etc.}
 
 ## Preserving Slack Activity in GitHub
 
