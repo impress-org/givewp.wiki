@@ -19,7 +19,7 @@ Use [Slack Message Threads](https://get.slack.help/hc/en-us/articles/11500076992
 
 - Keep related conversation together in a single thread.
 - Answer a direct question posed by another developer in the main channel.
-- Clarify issues, commit messages, or pull requests that have been echoed in the channel.
+- Clarify issues, commit messages, or pull requests that have been echoed from GitHub.
 
 ### Thread Etiquette
 
