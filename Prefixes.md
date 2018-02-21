@@ -76,6 +76,7 @@ These scopes pertain to plugin or database updates.
 
 These scopes pertain to configuration files found in the plugin's root directory.
 
+- `composer`
 - `webpack`
 - `gulp`
 - `bower`
