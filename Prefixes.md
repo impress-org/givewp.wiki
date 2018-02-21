@@ -93,7 +93,7 @@ These scopes pertain to a variety of issues that don't fit neatly into other cat
 - `api` - Give API
 - `cli` - Give CLI
 - `cron` - WP Cron
-- `compat` - Compatibility with other plugins/themes
+- `compat` - Compatibility with plugins, themes, or server environments
 - `language` - A change related to translations
 
 ### Vendor
