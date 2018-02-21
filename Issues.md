@@ -7,9 +7,9 @@ Each issue should include a prefix with `type` and `scope` followed by a `subjec
 ## Examples
 
 - `build(webpack): add JS sourcemaps`
-- `doc(donors-query): improve clarity of DocBlocks`
-- `feat(reports): add summary report for all forms`
-- `style(payments-query): format class according to WPCS`
+- `doc(donor): improve clarity of DocBlocks`
+- `feat(admin-report): add summary report for all forms`
+- `style(donation): format class according to WPCS`
 - `fix: prevent white screen after donation` 
 
 ## DO
