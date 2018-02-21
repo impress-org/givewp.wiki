@@ -32,16 +32,63 @@ The `type` of change within the prefix is always required. For consistency, the 
 
 ## Defining `scope` 
 
-The `scope` of change within the prefix is optional but encouraged. `scope` can be anything specifying the location of the change. Use the guidelines below to determine `scope`.
+The `scope` of change within the prefix is optional but encouraged. For consistency, the available scopes to choose from are limited to the following:
 
-1. **PHP Changes** - Slugify the name of the subpackage to which your change applies.
-    - If the package is `Give/Emails`, then the scope is `emails`.
-    - If the package is `Plugin/Some_Package`, then the scope is `some-package`.
-2. **CSS/JS Changes** - Slugify the CSS or JS module. Omit any project prefixes such as `give`.
-    - If the CSS module is `give-blank-slate`, then the scope is `blank-slate`.
-    - If the JS module contains a class named `GiveDonor`, then the scope is `donor`.
-3. **File-specific Changes** - When none of the above are relevant, slugify the filename.
-    - If the filename is `admin-widgets.js`, then the scope is `admin-widgets`.
-4. **Broad Scope Changes** - Finally, if the changes in question don't fit neatly into a single scope, don't stress about it. Just leave the `scope` out of the prefix.
+### Admin Scopes
 
-Remember the goal is to group similar commits together and make them easier to scan in a commit log, on GitHub, or within Slack. So the actual name of the `scope` isn't as important as the consistency with which we use it over time.
+- `admin-welcome` - Admin Welcome screen
+- `admin-form` - Admin Form screens
+- `admin-donation` - Admin Donation screens
+- `admin-donor` - Admin Donor screens
+- `admin-report` - Admin Report screens
+- `admin-setting` - Admin Settings screens
+- `admin-email` - Admin email templates or settings
+- `admin-license` - Admin license settings
+- `admin-add-on` - Admin Add-ons screen
+- `admin-tool` - Admin Tools screens
+- `admin-shortcode` - Admin shortcode builder
+- `admin-widget` - Admin widget screen
+- `admin-tinymce` - Admin TinyMCE editor
+- `admin-notice` - Admin notices
+- `admin-gateway` - Admin gateway configuration
+
+### Front End Scopes
+
+- `form` - Front-end form functionality or presentation
+- `shortcode` - Front-end shortcode
+- `widget` - Front-end widget
+- `notice` - Front-end notices
+- `login` - Front-end user login
+- `gateway` - Front-end payment processing (on form submission)
+
+### Updates
+
+- `update` - A change related to plugin update
+- `db-update` - A change related to database update 
+
+### Configuration
+
+- `webpack`
+- `gulp`
+- `bower`
+- `eslint`
+- `travis`
+- `phpunit`
+
+### Miscellaneous
+
+- `api` - Give API
+- `cli` - Give CLI
+- `cron` - WP Cron
+- `compat` - Compatibility with other plugins/themes
+- `language` - A change related to translations
+- `font` - Added, removed, or updated font
+
+### Vendor 
+
+- `accounting`
+- `chosen`
+- `float-labels`
+- `magnific`
+- `repeater`
+- `tooltip`
