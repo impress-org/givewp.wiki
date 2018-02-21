@@ -14,9 +14,9 @@ Each commit message should follow the format above with blank lines clearly sepa
 ## Examples
 
 - ``build(webpack): set `sourcemap: true` in UglifyJS plugin``
-- ``doc(donors-query): add missing `@since` tags throughout class``
-- ``feat(reports): migrate methods from `[give_totals]` shortcode``
-- `style(payments-query): correct indentation`
+- ``doc(donor): add missing `@since` tags throughout class``
+- ``feat(admin-report): migrate methods from `[give_totals]` shortcode``
+- `style(donation): correct indentation`
 - `fix(donation): ensure PHP 5.3 compatibility in array syntax`
 
 ## DO
