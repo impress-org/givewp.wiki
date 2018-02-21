@@ -34,7 +34,7 @@ The `type` of change within the prefix is always required. For consistency, the 
 
 The `scope` of change within the prefix is optional but encouraged. For consistency, the available scopes to choose from are limited to the following:
 
-### Admin Scopes
+### Admin
 
 - `admin-welcome` - Admin Welcome screen
 - `admin-form` - Admin Form screens
@@ -52,7 +52,7 @@ The `scope` of change within the prefix is optional but encouraged. For consiste
 - `admin-notice` - Admin notices
 - `admin-gateway` - Admin gateway configuration
 
-### Front End Scopes
+### Front End
 
 - `form` - Front-end form functionality or presentation
 - `shortcode` - Front-end shortcode
