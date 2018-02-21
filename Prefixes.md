@@ -60,6 +60,8 @@ These scopes pertain to issues within WP Admin.
 These scopes pertain to issues on the front end of the website.
 
 - `form` - Front-end form functionality or presentation
+- `donor` - Front-end donor
+- `donation` - Front-end donation
 - `shortcode` - Front-end shortcode
 - `widget` - Front-end widget
 - `notice` - Front-end notices
