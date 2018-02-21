@@ -83,6 +83,7 @@ These scopes pertain to configuration files found in the plugin's root directory
 - `eslint`
 - `travis`
 - `phpunit`
+- `phpcs`
 
 ### Miscellaneous
 
