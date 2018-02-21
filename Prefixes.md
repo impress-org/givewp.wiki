@@ -36,6 +36,8 @@ The `scope` of change within the prefix is optional but encouraged. For consiste
 
 ### Admin
 
+These scopes pertain to issues within WP Admin.
+
 - `admin-welcome` - Admin Welcome screen
 - `admin-form` - Admin Form screens
 - `admin-donation` - Admin Donation screens
@@ -54,6 +56,8 @@ The `scope` of change within the prefix is optional but encouraged. For consiste
 
 ### Front End
 
+These scopes pertain to issues on the front end of the website.
+
 - `form` - Front-end form functionality or presentation
 - `shortcode` - Front-end shortcode
 - `widget` - Front-end widget
@@ -63,10 +67,14 @@ The `scope` of change within the prefix is optional but encouraged. For consiste
 
 ### Updates
 
+These scopes pertain to plugin or database updates.
+
 - `update` - A change related to plugin update
 - `db-update` - A change related to database update 
 
 ### Configuration
+
+These scopes pertain to configuration files found in the plugin's root directory.
 
 - `webpack`
 - `gulp`
@@ -77,6 +85,8 @@ The `scope` of change within the prefix is optional but encouraged. For consiste
 
 ### Miscellaneous
 
+These scopes pertain to a variety of issues that don't fit neatly into other categories.
+
 - `api` - Give API
 - `cli` - Give CLI
 - `cron` - WP Cron
@@ -84,7 +94,9 @@ The `scope` of change within the prefix is optional but encouraged. For consiste
 - `language` - A change related to translations
 - `font` - Added, removed, or updated font
 
-### Vendor 
+### Vendor
+
+These scopes pertain to third-party vendor scripts or styles that are used by the plugin.
 
 - `accounting`
 - `chosen`
