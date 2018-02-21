@@ -10,9 +10,9 @@ Each issue, commit message, and pull request should include a prefix that commun
 ## Examples
 
 - `build(webpack):` - Signals that the build system is affected, specifically in regards to webpack.
-- `doc(donors-query):` - Signals that inline documentation within the `Donors_Query` class is affected.
-- `feat(reports):` - Signals that a new reports feature is being proposed or added. 
-- `style(payments-query):` - Signals that code style (e.g. whitespace) within the `Payments_Query` class is affected. 
+- `doc(donor):` - Signals that inline documentation related to donor functinoality class is affected.
+- `feat(admin-report):` - Signals that a new report feature in WP Admin is being proposed or added. 
+- `style(donation):` - Signals that code style (e.g. whitespace) related to donation functionality is affected. 
 - `fix:` - Signals that a bug exists but the `scope` of the problem is unknown. Note the unknown `scope` has been omitted.
 
 ## Defining `type` 
@@ -92,7 +92,6 @@ These scopes pertain to a variety of issues that don't fit neatly into other cat
 - `cron` - WP Cron
 - `compat` - Compatibility with other plugins/themes
 - `language` - A change related to translations
-- `font` - Added, removed, or updated font
 
 ### Vendor
 
