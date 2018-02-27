@@ -81,6 +81,7 @@ These scopes pertain to configuration files found in the plugin's root directory
 
 - `composer`
 - `webpack`
+- `npm`
 - `gulp`
 - `bower`
 - `eslint`
