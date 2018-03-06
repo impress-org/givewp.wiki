@@ -2,9 +2,9 @@
 
 ```
 {type}({scope}): {subject line}
-{blank line}
+
 The motivation for this change is...
-{blank line}
+
 The issue is resolved by...
 {footer}
 ```
