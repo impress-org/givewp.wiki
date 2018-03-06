@@ -1,6 +1,6 @@
 ### Development Workflow
 
-* [[Overview|Git Communication Standards]]
+* [[Overview|Development Workflow Overview]]
 
 ### Git Communication Standards
 
