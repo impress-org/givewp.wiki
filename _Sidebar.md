@@ -2,7 +2,7 @@
 
 * [[Overview|Development Workflow Overview]]
 
-### Git Communication Standards
+### Communication Standards
 
 * [[Overview|Git Communication Standards]]
 * [[Prefixes|Prefixes]]
