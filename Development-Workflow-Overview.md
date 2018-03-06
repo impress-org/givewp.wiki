@@ -14,7 +14,10 @@ The following will provide clarity to interchangeable terms between the agile de
 
 ### Sprints → Milestones
 
-Sprints are a fixed length of time during which an agreed-upon chunk of work is completed and ready to be shipped. **Sprints are mirrored in GitHub with Milestones.**
+Sprints are a fixed length of time during which an agreed-upon chunk of work is completed and ready to be shipped. 
+
+- **Sprints are mirrored in GitHub with Milestones**
+- **Once a sprint begins, issues should remain fixed**
 
 ### Epics → Epics
 
@@ -25,3 +28,17 @@ Epics have  flexible scopes. Subtasks can be added, edited, and removed as neede
 ### User Stories → GitHub Issues
 
 Within this workflow, issues (user stories) are the main task-tracking system used to log bugs and scope out new features. Issues provide a place to talk about the amazing we're you're building. Issues should always be written in the [[suggested format|Issues]].
+
+### Product Backlog  → GitHub issues without a Milestone
+
+The backlog includes, well, pretty much everything. The backlog is ordered vertically by each issue's priority.
+
+The backlog is a collection of issues containing everything from half-baked feature ideas, things we might do in the future, technical work, bugs, and anything else. 
+
+**The point is to make a habit of getting stuff out of your head, and into GitHub.** That said, we do regular backlog reviews and if we feel an issue is never going to get done or is not valid anymore then it may likely get closed. **All issues will be closed with an explanation as to why it was closed.** If you don't agree with an issue's closure then feel free to express why in that issue. They're easy to reopen. 
+
+### Sprint Backlog  → GitHub issues with a Milestone
+
+The sprint backlog contains the work the team has committed to tackling in a given Milestone. Issues here should be estimated, include detail, and have a Milestone attached. They are vertically arranged by priority in this pipeline.
+
+**When a team member is ready for a new task, they simply filter the board by Milestone, then drag issues from the Backlog to the In Progress pipelines.**
