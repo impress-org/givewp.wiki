@@ -35,7 +35,9 @@ The backlog includes, well, pretty much everything. The backlog is ordered verti
 
 The backlog is a collection of issues containing everything from half-baked feature ideas, things we might do in the future, technical work, bugs, and anything else. 
 
-**The point is to make a habit of getting stuff out of your head, and into GitHub.** That said, we do regular backlog reviews and if we feel an issue is never going to get done or is not valid anymore then it may likely get closed. **All issues will be closed with an explanation as to why it was closed.** If you don't agree with an issue's closure then feel free to express why in that issue. They're easy to reopen. 
+**Make a habit of getting stuff out of your head, and into GitHub.** That said, we do regular backlog reviews and if we feel an issue is never going to get done or is not valid anymore then it may likely get closed. 
+
+**All issues will be closed with an explanation as to why it was closed.** If you don't agree with an issue's closure then feel free to express why in that issue. They're easy to reopen. 
 
 ### Sprint Backlog  → GitHub issues with a Milestone
 
