@@ -1,38 +1,89 @@
-The GiveWP development team works in an agile workflow that is iterative, interactive, and transparent through ZenHub. The goal is to release usable code more frequently with  continual testing along the way. 
+The GiveWP approach to development can be described as a goal-oriented [agile workflow](https://en.wikipedia.org/wiki/Agile_software_development). We leverage aspects of [Scrum](https://en.wikipedia.org/wiki/Scrum_(software_development)) and [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)) frameworks with a focus on transparency, inspection, and adaptation. The goal is to release usable code more frequently with continual testing along the way.
 
-## Agile Concepts in GitHub
+## Goal-Oriented Agile Development
 
-The following will provide clarity to interchangeable terms between the agile development and GitHub. 
+Each aspect of our agile development workflow serves a specific purpose that moves the team closer to achieving their goals. Everything has it's place; these purposes do not overlap. The list below examines each aspect of our workflow and its purpose. In some cases agile terms are referred to by different names in GitHub and ZenHub. 
 
-### Sprints → Milestones
+### User Stories (GitHub Issues)
 
-Sprints are a fixed length of time during which an agreed-upon chunk of work is completed and ready to be shipped. 
+Each goal starts with a user story that communicates that goal from the perspective of specific type of user. Issues should always be written in the [[suggested format|Issues]].
 
-- **Sprints are mirrored in GitHub with Milestones**
-- **Once a sprint begins, issues should remain fixed**
+Example user stories include:
 
-### Epics → Epics
+- As a < type of user >, I want < some goal > so that < some reason >.
+- As a donor, I want Apple Pay support so that I can complete mobile transactions faster.
+- As an accountant, I want to export quarterly donations so I can import them into bookkeeping software.
+- As a developer, I want to disable CSS so I can provide my own custom styles.
 
-Epics are essentially just big issues (for example, “Donor Screen Redesign” would be an Epic, while "Change button color" would be an issue within that Epic. Think of it as a top-level issue that includes all subtasks for completing that higher issue.
+### Epics (Collections of GitHub Issues)
 
-Epics have  flexible scopes. Subtasks can be added, edited, and removed as needed. In contrast to Sprints, Epics are not necessarily related by time. It can take several Sprints to complete an Epic, and that's okay!
+Epics represent large, multi-part goals, that are typically too big to implement in a single sprint.
 
-### User Stories → GitHub Issues
+- Epics have flexible scopes. Issues can be added, edited, and removed as needed.
+- In contrast to sprints, epics are not timeboxed.
+- It can take several sprints to complete an epic, and that's okay!
 
-Within this workflow, issues (user stories) are the main task-tracking system used to log bugs and scope out new features. Issues provide a place to talk about the amazing we're you're building. Issues should always be written in the [[suggested format|Issues]].
+Epics are essentially just big issues. For example, `epic: improve donor screen UI` would be an epic, while `fix: improve button contrast` would be an issue within that epic.
 
-### Product Backlog  → GitHub issues without a Milestone
+### Sprints (Milestones)
+A sprint represents a timeboxed effort towards a group of goals.
 
-The backlog includes, well, pretty much everything. The backlog is ordered vertically by each issue's priority.
+- Once a sprint begins, issues should remain fixed, with exceptions for urgent hotfixes.
+- Sprints begin with a sprint kickoff and end with a sprint retrospective.
+- Sprints are mirrored in GitHub through Milestones.
 
-The backlog is a collection of issues containing everything from half-baked feature ideas, things we might do in the future, technical work, bugs, and anything else. 
+### Sprint Backlog (GitHub issues with a Milestone)
 
-**Make a habit of getting stuff out of your head, and into GitHub.** That said, we do regular backlog reviews and if we feel an issue is never going to get done or is not valid anymore then it may likely get closed. 
+The sprint backlog contains the work the team has committed to tackling in a given period of time. Issues in the sprint backlog should include the following:
 
-**All issues will be closed with an explanation as to why it was closed.** If you don't agree with an issue's closure then feel free to express why in that issue. They're easy to reopen. 
+- Simple, clear user story.
+- Steps to reproduce in the case of bugs.
+- Granular task list that is updated as progress is completed.
+- Estimated number of story points.
+- One assignee.
+- One milestone.
 
-### Sprint Backlog  → GitHub issues with a Milestone
+Issues in the sprint backlog are vertically ordered by priority in the pipeline. When a team member is ready for a new issue, they filter the board by milestone, then drag issues from the `Backlog` to the `In Progress` pipeline.**
 
-The sprint backlog contains the work the team has committed to tackling in a given Milestone. Issues here should be estimated, include detail, and have a Milestone attached. They are vertically arranged by priority in this pipeline.
+### Product Backlog (GitHub issues without a Milestone)
 
-**When a team member is ready for a new task, they simply filter the board by Milestone, then drag issues from the Backlog to the In Progress pipelines.**
+The product backlog includes all issues not assigned in the current sprint. It is ordered vertically by each issue's priority. Issues may include half-baked feature ideas, things we might do in the future, technical work, bugs, and anything else that may be addressed in future sprints.
+
+- Get stuff out of your head and into GitHub. We do regular backlog reviews, and if we feel an issue is never going to get done or is not valid anymore then it may be closed. 
+- Provide an explanation for all closed issues. If you don't agree with an issue's closure then feel free to express why in that issue. Closed issues are easy to reopen.
+
+### Story Points
+
+Story points indicate the complexity of achieving a goal.
+
+_Needs detail._
+
+### Commits
+
+Commit messages represent a single step in pursuit of a goal.
+
+_Needs detail._
+
+### Pull Requests
+
+A pull request represent a proposed solution to a goal.
+
+_Needs detail._
+
+### Release
+
+A release indicates progress and velocity of development towards a set of defined goals.
+
+### Labels
+
+Labels indicate action needed from fellow team members to assist in achieving a goal.
+
+With consistent label usage, a team member should be able to open the issues at any time and see where help is needed. Labels will be conistent across all repositories. Do not add your own labels.
+
+Labels include:
+
+- `urgent` - signals need for attention from first available team member
+- `needs-feedback` - signals need for general team discussion
+- `needs-design-feedback` - signals need for design feedback
+- `needs-dev-feedback` - signals need for developer feedback
+- `needs-docs` - signals need for new documentation
