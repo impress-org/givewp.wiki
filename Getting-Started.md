@@ -4,9 +4,9 @@ ZenHub layers additional functionality on top of the GitHub UI that is essential
 
 1. Create a [ZenHub](https://www.zenhub.com/) account.
 2. Install the Chrome or Firefox extension.
-3. Ask to be added to WordImpress organization.
+3. Ask to be added to the WordImpress organization on GitHub if you're not already.
 
-Once you're up and running with ZenHub you will see additional features available in GitHub such as the [Boards](https://github.com/WordImpress/Give/#boards) and [Reports](https://github.com/WordImpress/Give/#reports). If you don't see them you may need to check if you've added the extension properly.
+Once you're up and running with ZenHub you will see additional features available in GitHub such as the [Boards](https://github.com/WordImpress/Give/#boards) and [Reports](https://github.com/WordImpress/Give/#reports). If you don't see them, you may need to check if you've added the extension properly.
 
 ## Navigating Repositories
 
