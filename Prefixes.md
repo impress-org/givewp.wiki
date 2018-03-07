@@ -33,7 +33,7 @@ The `type` of change within the prefix is always required. For consistency, the 
 
 ## Defining `scope` 
 
-The `scope` of change within the prefix is optional but encouraged. For consistency, the available scopes to choose from are limited to the following:
+The `scope` of change within the prefix is optional but encouraged. For consistency, choose from the following whenever possible:
 
 ### Admin
 
