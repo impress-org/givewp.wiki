@@ -1,6 +1,7 @@
 ### Development Workflow
 
 * [[Overview|Development Workflow Overview]]
+* [[Getting Started|Getting Started]]
 * [[Sprints|Sprints]]
 
 ### Communication Standards
