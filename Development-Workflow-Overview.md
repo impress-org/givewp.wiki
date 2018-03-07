@@ -10,7 +10,7 @@ Each goal starts with a user story that communicates that goal from the perspect
 
 Example user stories include:
 
-- As a < type of user >, I want < some goal > so that < some reason >.
+- As a `<type of user>`, I want `<some goal>` so that `<some reason>`.
 - As a donor, I want Apple Pay support so that I can complete mobile transactions faster.
 - As an accountant, I want to export quarterly donations so I can import them into bookkeeping software.
 - As a developer, I want to disable CSS so I can provide my own custom styles.
