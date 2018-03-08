@@ -1,6 +1,6 @@
 ## Format
 
-`{issue title} #{issue number}`
+`<issue title> #<issue number>`
 
 Each pull request title should include the `issue title` followed by the `issue number`.
 
@@ -18,7 +18,7 @@ Given an issue number `123` and issue title `fix(form): improve vertical rhythm`
 2. End each pull request title with the issue number.
 3. Use the [imperative mood](https://chris.beams.io/posts/git-commit/#imperative).
 4. Wrap any code, such as `Class_Name`, `method()`, `$property`, `$variable`, or `@tag`, in backticks.
-5. Add `Closes #{issue number}` if the pull request should close the issue upon merging.
+5. Add `Closes #<issue number>` if the pull request should close the issue upon merging.
 6. Follow the pull request template within reason. Before submitting, remove all HTML comments and any headings that do not apply. This will result in cleaner presentation of issue when it is consumed via an API by third-party apps like Slack.
 
 ## DO NOT
