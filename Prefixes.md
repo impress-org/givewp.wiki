@@ -88,6 +88,8 @@ These scopes pertain to configuration files found in the plugin's root directory
 - `travis`
 - `phpunit`
 - `phpcs`
+- `git`
+- `github`
 
 ### Miscellaneous
 
@@ -98,6 +100,7 @@ These scopes pertain to a variety of issues that don't fit neatly into other cat
 - `cron` - WP Cron
 - `compat` - Compatibility with plugins, themes, or server environments
 - `language` - A change related to translations
+- `wiki` - GitHub Wiki
 
 ### Vendor
 
