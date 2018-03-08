@@ -1,6 +1,6 @@
 ## Format
 
-`{type}({scope}):`
+`<type>(<scope>):`
 
 Each issue, commit message, and pull request should include a prefix that communicates `type` and `scope` of change. The lowercase prefix begins with `type` followed by `scope` wrapped in parentheses and ends with a colon.
 
