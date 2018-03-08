@@ -6,6 +6,7 @@
 The motivation for this change is...
 
 The issue is resolved by...
+
 <footer>
 ```
 
