@@ -1,6 +1,6 @@
 ## Format
 
-`{type}({scope}): {subject line}`
+`<type>(<scope>): <subject line>`
 
 Each issue should include a prefix with `type` and `scope` followed by a `subject line`.
 
@@ -14,7 +14,7 @@ Each issue should include a prefix with `type` and `scope` followed by a `subjec
 
 ## DO
 
-1. Begin each issue title with a `{type}({scope}):` prefix.
+1. Begin each issue title with a `<type>(<scope>):` prefix.
 2. Use the [imperative mood](https://chris.beams.io/posts/git-commit/#imperative).
 3. Wrap any code, such as `Class_Name`, `method()`, `$property`, `$variable`, or `@tag`, in backticks.
 4. Write goal-oriented issue titles. Think about the problem that needs solved and turn it into a goal.
