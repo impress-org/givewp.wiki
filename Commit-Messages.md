@@ -1,12 +1,12 @@
 ## Format
 
 ```
-{type}({scope}): {subject line}
+<type>(<scope>): <subject line>
 
 The motivation for this change is...
 
 The issue is resolved by...
-{footer}
+<footer>
 ```
 
 Each commit message should follow the format above with blank lines clearly separating subject line and body.
@@ -21,7 +21,7 @@ Each commit message should follow the format above with blank lines clearly sepa
 
 ## DO
 
-1. Begin each commit message with a `{type}({scope}):` prefix.
+1. Begin each commit message with a `<type>(<scope>):` prefix.
 2. Use the [imperative mood](https://chris.beams.io/posts/git-commit/#imperative).
 3. Separate subject line from body with a blank line.
 4. Add an optional message body to explain the motivation for the change and how you resolved it. 
