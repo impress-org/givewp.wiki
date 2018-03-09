@@ -101,7 +101,7 @@ These scopes pertain to a variety of issues that don't fit neatly into other cat
 - `cli` - Give CLI
 - `cron` - WP Cron
 - `compat` - Compatibility with plugins, themes, or server environments
-- 'gutenberg` - Functionality specific to Gutenberg
+- `gutenberg` - Functionality specific to Gutenberg
 - `language` - A change related to translations
 - `wiki` - GitHub Wiki
 
