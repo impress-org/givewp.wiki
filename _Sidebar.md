@@ -17,6 +17,6 @@
 
 ### Release Planning
 
-* [[Give|Give Releases]]
-* [[Recurring Donations|Recurring Donation Releases]]
-* [[Square|Square Releases]]
+* [[Give|Give Release Planning]]
+* [[Recurring Donations|Recurring Donation Release Planning]]
+* [[Square|Square Release Planning]]
