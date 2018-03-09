@@ -1,8 +1,25 @@
 The GiveWP approach to development can be described as a goal-oriented [agile workflow](https://en.wikipedia.org/wiki/Agile_software_development). We leverage aspects of [Scrum](https://en.wikipedia.org/wiki/Scrum_(software_development)) and [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)) frameworks with a focus on transparency, inspection, and adaptation. The goal is to release usable code more frequently with continual testing along the way.
 
+## Agile Development Principles
+
+The Manifesto for Agile Software Development is based on [twelve principles](https://en.wikipedia.org/wiki/Agile_software_development#Agile_software_development_principles):
+
+1. Customer satisfaction by early and continuous delivery of valuable software
+2. Welcome changing requirements, even in late development
+3. Working software is delivered frequently (weeks rather than months)
+4. Close, daily cooperation between business people and developers
+5. Projects are built around motivated individuals, who should be trusted
+6. Face-to-face conversation is the best form of communication (co-location)
+7. Working software is the primary measure of progress
+8. Sustainable development, able to maintain a constant pace
+9. Continuous attention to technical excellence and good design
+10. Simplicity—the art of maximizing the amount of work not done—is essential
+11. Best architectures, requirements, and designs emerge from self-organizing teams
+12. Regularly, the team reflects on how to become more effective, and adjusts accordingly
+
 ## Goal-Oriented Agile Development
 
-Each aspect of our agile development workflow serves a specific purpose that moves the team closer to achieving their goals. Everything has it's place; these purposes do not overlap. The list below examines each aspect of our workflow and its purpose. In some cases agile terms are referred to by different names in GitHub and ZenHub. 
+Each aspect of our agile development workflow serves a specific purpose that moves the team closer to achieving their goals. The list below examines each aspect of our workflow and its purpose. In some cases agile terms are referred to by different names in GitHub and ZenHub. 
 
 ### User Stories (GitHub Issues)
 
