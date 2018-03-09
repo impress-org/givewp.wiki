@@ -21,23 +21,23 @@ Release planning is focused on the needs of stakeholders. While a stakeholder is
 - Potential User - considers using the product but has not yet taken action
 - Developer - develops the product or solutions that implement or extend the product
 
-### Components of a Successful Release
+## Components of a Successful Release
 
 A successful release should address at least one new benefit, pain point, and barrier. In doing so, the team ensures they are consistently delivering value to both existing and potential users, as well as the developers who implement and extend the product. This allows the business to maintain a satisfied user base while growing its appeal to new users over time.
 
-#### 1. Benefit
+### 1. Benefit
 
 - Audience: Existing User, Potential User, Developer
 - Definition: A new benefit is value realized from functionality that did not previously exist. It increases the appeal of the product to existing and potential Users, and possibly developers.
 
 _Note:_ Release planning intentionally focuses on "benefits" instead of "features" in order to generate discussion around added value as opposed to technical implementation.
 
-#### 2. Pain Point
+### 2. Pain Point
 
 - Audience: Existing User, Developer
 - Definition: A pain point is a problem with existing functionality that may turn existing users away because of a frustrating or broken experience. Addressing pain points shows the user base that the team is invested in their success and creates long-term customer relationships.
 
-#### 3. Barrier
+### 3. Barrier
 
 - Audience: Potential User
 - Definition: A barrier is a lack of functionality that prevents potential users from adopting the product or turns them towards an alternative. If the team commits to removing at least one barrier with each release, then the pool of potential users is more likely to grow over time.
