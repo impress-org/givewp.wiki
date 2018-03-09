@@ -46,6 +46,10 @@ _Note:_ Release planning intentionally focuses on "benefits" instead of "feature
 
 When deciding which feature, pain point, or barrier to address, team members should discuss the user stories associated with each proposed change. In doing so, the team will gain a sense of which goals create the most value based on the rationale of the change and the potential audience it could impact.
 
+## Release Schedule
+
+Releases should be planned one minor point release ahead. So when version `2.0.0` releases, the planning of `2.1.0` should begin. This provides enough focus to guide upcoming sprints while remaining agile and able to adapt. Longer-term planning can still occur within epics but should not be associated with a release that is farther out than one minor point release.
+
 ## Release Reports
 
 [Release reports](https://www.zenhub.com/guides/release-reports) provide visibility into multi-team, multi-sprint goals to alleviate the unknowns that come with planning long-term deliverables.
