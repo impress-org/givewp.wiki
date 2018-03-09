@@ -21,6 +21,7 @@ The `type` of change within the prefix is always required. For consistency, the 
 
 - `build` - A change that affects the build system or external dependencies (e.g. webpack, npm)
 - `dep` - A deprecated piece of code
+- `design` - A visual change to the user interface
 - `doc` - A documentation change
 - `feat` - A new feature
 - `fix` - A bug fix
