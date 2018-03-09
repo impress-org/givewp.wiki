@@ -88,3 +88,4 @@ Labels include:
 - `needs-design-feedback` - signals need for design feedback
 - `needs-dev-feedback` - signals need for developer feedback
 - `needs-docs` - signals need for new documentation
+- `Epic` - auto-generated label by ZenHub only used for epics
