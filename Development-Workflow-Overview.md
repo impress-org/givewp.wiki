@@ -82,7 +82,8 @@ With consistent label usage, a team member should be able to open the issues at 
 
 Labels include:
 
-- `urgent` - signals need for attention from first available team member
+- `urgent` - signals need for immediate attention in the current sprint
+- `high-priority` - signals need for attention in the next sprint
 - `needs-feedback` - signals need for general team discussion
 - `needs-design-feedback` - signals need for design feedback
 - `needs-dev-feedback` - signals need for developer feedback
