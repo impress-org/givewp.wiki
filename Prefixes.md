@@ -23,6 +23,7 @@ The `type` of change within the prefix is always required. For consistency, the 
 - `dep` - A deprecated piece of code
 - `design` - A visual change to the user interface
 - `doc` - A documentation change
+- `epic` - An epic comprised of multiple issues
 - `feat` - A new feature
 - `fix` - A bug fix
 - `font` - A font file that is added or removed
