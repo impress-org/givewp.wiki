@@ -6,4 +6,4 @@ This document is used for planning the focus of upcoming releases. It does not g
 - [ ] **Donor Wall** - Give users can allow donors to opt in and display their donation so that others are encouraged to give.
 - [ ] **Form Grid** - Give users can display multiple Give forms on one page so that donors can quickly choose a cause.
 - [x] **Gateway Labeling** - Give users can customize payment gateway labels through a UI so that donors can easily distinguish gateways.
-- [x] **Settings Import/Export** - Give users can export and import Give settings so that they don't have to manually recreate their Give environment in each site.
+- [x] **Import/Export Enhancements** - Give users can export and import Give settings, donors, and donations so that they don't have to manually recreate their Give environment in each site.
