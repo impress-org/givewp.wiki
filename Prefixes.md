@@ -117,3 +117,52 @@ These scopes pertain to third-party vendor scripts or styles that are used by th
 - `magnific`
 - `repeater`
 - `tooltip`
+
+### Other Give Repositories
+
+Give add-ons and other supporting repositories should only use a single scope based on the repository slug. Every issue within that repository should use that scope. This makes it easier to differentiate non-core issues when viewed alongside all other issues.
+
+- `2checkout` - 2Checkout
+- `americloud` - Americloud Payments
+- `authorize` - Authorize Gateway
+- `aweber` - Aweber
+- `braintree` - Braintree Gateway
+- `ccavenue` - CCAvenue
+- `constant` - Constant Contact
+- `convertkit` - Convertkit
+- `csv-toolbox` - CSV Toolbox
+- `currency` - Currency Switcher
+- `display-donors` - Display Donors
+- `dwolla` - Dwolla
+- `edd-sl` - EDD Software Licensing API Extended
+- `email-reports` - Email Reports
+- `fee-recovery` - Fee Recovery
+- `countdown` - Form Countdown
+- `ffm` - Form Field Manager
+- `gift-aid` - Gift Aid
+- `gocardless` - GoCardless
+- `analytics` - Google Analytics
+- `iats` - iATS
+- `juspay` - Juspay
+- `mailchimp` - MailChimp
+- `manual` - Manual Donations
+- `mollie` - Mollie
+- `payfast` - PayFast
+- `paymill` - Paymill
+- `paypal-pro` - PayPal Pro
+- `paytm` - Paytm
+- `payumoney` - PayUmoney
+- `pdf-receipts` - PDF Receipts
+- `per-form-gateways` - Per Form Gateways
+- `quickbooks` - Quickbooks Payments
+- `razorpay` - Razorpay
+- `recurring` - Recurring Donations
+- `settings-api-eg` - Settings API Example
+- `snippet` - Snippet Library
+- `sofort` - Sofort
+- `square` - Square
+- `stripe` - Stripe
+- `tributes` - Tributes
+- `website` - Website
+- `woocommerce` - WooCommerce
+- `zapier` - Zapier
