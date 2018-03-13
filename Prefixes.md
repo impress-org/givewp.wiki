@@ -56,6 +56,7 @@ These scopes pertain to issues within WP Admin.
 - `admin-tinymce` - Admin TinyMCE editor
 - `admin-notice` - Admin notices
 - `admin-gateway` - Admin gateway configuration
+- `admin-plugins` - Admin Plugins screen where plugins are installed/activated/updated
 
 ### Front End
 
