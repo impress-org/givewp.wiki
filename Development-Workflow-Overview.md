@@ -17,9 +17,9 @@ The Manifesto for Agile Software Development is based on [twelve principles](htt
 11. Best architectures, requirements, and designs emerge from self-organizing teams
 12. Regularly, the team reflects on how to become more effective, and adjusts accordingly
 
-## Goal-Oriented Agile Development
+## Give's Take on Agile Development
 
-Each aspect of our agile development workflow serves a specific purpose that moves the team closer to achieving their goals. The list below examines each aspect of our workflow and its purpose. In some cases agile terms are referred to by different names in GitHub and ZenHub. 
+Each aspect of our agile development workflow serves a specific purpose that moves the team closer to achieving their goals. The list below identifies each aspect of our workflow from start to finish. In some cases agile terms are referred to by different names in GitHub and ZenHub, and those names are noted in parentheses.
 
 ### User Stories (GitHub Issues)
 
