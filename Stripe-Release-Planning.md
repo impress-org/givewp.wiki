@@ -1,3 +1,5 @@
-## 1.6.0
+## 2.0.0
 
-- **Stripe Elements Field Updates**
+- [x] **Stripe Elements Field Updates**
+- [x] **Apple Pay/Google Pay**
+- [ ] **3D Secure Payments
