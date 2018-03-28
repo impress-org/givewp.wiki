@@ -98,13 +98,14 @@ These scopes pertain to configuration files found in the plugin's root directory
 
 These scopes pertain to a variety of issues that don't fit neatly into other categories.
 
+- `i18n` - Internationalization
+- `a11y` - Accessibility
 - `api` - Give API
 - `cli` - Give CLI
 - `cron` - WP Cron
 - `compat` - Compatibility with plugins, themes, or server environments
 - `gdpr` - General Data Protection Regulation
 - `gutenberg` - Functionality specific to Gutenberg
-- `language` - A change related to translations
 - `wiki` - GitHub Wiki
 
 ### Vendor
