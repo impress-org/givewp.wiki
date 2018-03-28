@@ -2,4 +2,4 @@
 
 - [x] **Stripe Elements Field Updates**
 - [x] **Apple Pay/Google Pay**
-- [ ] **3D Secure Payments
+- [ ] **3D Secure Payments**
