@@ -105,4 +105,4 @@ Labels include:
 - `needs-design-feedback` - signals need for design feedback
 - `needs-dev-feedback` - signals need for developer feedback
 - `needs-docs` - signals need for new documentation
-- `urgent` - signals need for immediate attention in the current sprint
+- `urgent` - signals need for immediate attention in the current sprint (reserved for critical bugs that are breaking live sites)
