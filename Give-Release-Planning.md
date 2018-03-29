@@ -8,4 +8,4 @@ This document is used for planning the focus of upcoming releases. It does not g
 - [x] **Gateway Labeling** - Customize payment gateway labels through a UI so that donors can easily distinguish gateways.
 - [x] **Sequential Ordering** - Set donation IDs to be ordered sequentially to prevent gaps in donation numbering.
 - [x] **Import/Export Give Settings** - Export and import Give settings so that they don't have to manually recreate their Give environment in each site.
-- [x] **Improved Donation History Export** - Control exactly which fields get exported, including fields created through Form Field Manager or custom code, right from your dashboard.
+- [ ] **Improved Donation History Export** - Control exactly which fields get exported, including fields created through Form Field Manager or custom code, right from your dashboard.
