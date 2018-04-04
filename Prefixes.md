@@ -19,6 +19,7 @@ Each issue, commit message, and pull request should include a prefix that commun
 
 The `type` of change within the prefix is always required. For consistency, the available types to choose from are limited to the following:
 
+- `blog` - A post that is required on the Give Developers Blog
 - `build` - A change that affects the build system or external dependencies (e.g. webpack, npm)
 - `dep` - A deprecated piece of code
 - `design` - A visual change to the user interface
