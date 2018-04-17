@@ -19,11 +19,10 @@ Each issue, commit message, and pull request should include a prefix that commun
 
 The `type` of change within the prefix is always required. For consistency, the available types to choose from are limited to the following:
 
-- `blog` - A post that is required on the Give Developers Blog
 - `build` - A change that affects the build system or external dependencies (e.g. webpack, npm)
 - `dep` - A deprecated piece of code
 - `design` - A visual change to the user interface
-- `doc` - A documentation change
+- `doc` - A documentation change within the source code
 - `epic` - An epic comprised of multiple issues
 - `feat` - A new feature
 - `fix` - A bug fix
@@ -33,6 +32,7 @@ The `type` of change within the prefix is always required. For consistency, the 
 - `refactor` - A code change that neither fixes a bug nor adds a feature
 - `style` - A change that does not affect the meaning of code (e.g. white-space)
 - `test` - A missing test or correction to an existing test
+- `web-doc` - A change to website documentation
 
 ## Defining `scope` 
 
