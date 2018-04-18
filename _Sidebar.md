@@ -4,6 +4,7 @@
 * [[Getting Started|Getting Started]]
 * [[Releases|Releases]]
 * [[Sprints|Sprints]]
+* [[Story Points|Story Points]]
 
 ### Communication Standards
 
