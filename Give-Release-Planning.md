@@ -2,7 +2,7 @@ This document is used for planning the focus of upcoming releases. It does not g
 
 ## 2.2.0
 
-- [ ] **Donor Wall** - Display donations from an existing form so that others are encouraged to give.
+- [ ] **Donor Wall** - Display donations and donor comments from an existing form so that others are encouraged to give.
 
 ## 2.1.0
 
