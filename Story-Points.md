@@ -30,7 +30,7 @@ The initial estimate is defined during sprint planning by the Product Owner and/
 
 ### `8-13` Story Points
 
-- Suitable for more complex goals requiring a day or more to complete.
+- Suitable for more complex goals requiring a full day or more to complete.
 - The solution is unknown and requires a proposed solution with feedback from the team before proceeding.
 - A single issue should never have an estimate larger than `13`. If it does, that is a signal that the issue should be converted to an epic or broken down into smaller issues.
 
