@@ -6,7 +6,7 @@ The story point scale below reflects the default values [suggested by ZenHub](ht
 
 ## Setting the Initial Estimate
 
-The initial estimate is defined during sprint planning by the Product Owner and/or Scrum Master. The initial estimates are used to gauge how many story points the team is capable of in a sprint based on past performance. These estimates can and should change once the assigned developer has a better understanding of the issue.
+The initial estimate is defined during sprint planning by the Product Owner and/or Scrum Master. These estimates are used to gauge how many story points the team is capable of in a sprint based on past performance. These estimates can and should change once the assigned developer has a better understanding of the issue.
 
 ### `1-3` Story Points
 
