@@ -3,6 +3,10 @@ This document is used for planning the focus of upcoming releases. It does not g
 ## 2.2.0
 
 - [ ] **Donor Wall** - Display donations and donor comments from an existing form so that others are encouraged to give.
+- [ ] **GDPR Tools** - Provide tools for admins to remain GDPR-compliant while accepting donations.
+- [ ] **Donor Titles** - Allow users to enter their title (Mr./Mrs./Ms./Dr./etc.) with each donation.
+- [ ] **Deactivation Notice** - Provide additional insight to Give developers regarding why the plugin was deactivated and how it can improve.
+- [ ] **Donor Spam Prevention** - Minimize the amount of spam that passes through a donation form through additional form validations.
 
 ## 2.1.0
 
