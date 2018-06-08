@@ -107,6 +107,7 @@ These scopes pertain to a variety of issues that don't fit neatly into other cat
 - `compat` - Compatibility with plugins, themes, or server environments
 - `gdpr` - General Data Protection Regulation
 - `gutenberg` - Functionality specific to Gutenberg
+- `sessions` - PHP Sessions
 - `wiki` - GitHub Wiki
 
 ### Vendor
