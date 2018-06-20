@@ -10,6 +10,7 @@ This document is used for planning the focus of upcoming releases. It does not g
 - [x] **Donor Titles** - Allow users to enter their title (Mr./Mrs./Ms./Dr./etc.) with each donation.
 - [ ] **Deactivation Notice** - Provide additional insight to Give developers regarding why the plugin was deactivated and how it can improve.
 - [x] **Donor Spam Prevention** - Minimize the amount of spam that passes through a donation form through additional form validations.
+- [ ] **Better Session Management** - Improve performance of user sessions throughout Give.
 
 ## 2.1.0
 
