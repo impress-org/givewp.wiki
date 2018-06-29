@@ -29,6 +29,7 @@ The `type` of change within the prefix is always required. For consistency, the 
 - `font` - A font file that is added or removed
 - `image` - An image file that is added or removed (e.g. JPG, GIF, PNG, SVG)
 - `perf` - A code change that improves performance
+- `qa` - An issue involving manual testing for quality assurance
 - `refactor` - A code change that neither fixes a bug nor adds a feature
 - `style` - A change that does not affect the meaning of code (e.g. white-space)
 - `test` - A missing test or correction to an existing test
