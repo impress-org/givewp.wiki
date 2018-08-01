@@ -120,6 +120,7 @@ These scopes pertain to third-party vendor scripts or styles that are used by th
 - `float-labels`
 - `magnific`
 - `repeater`
+- `tcpdf`
 - `tooltip`
 
 ### Other Give Repositories
