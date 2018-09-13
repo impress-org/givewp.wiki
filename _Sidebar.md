@@ -15,10 +15,3 @@
 * [[Pull Requests|Pull Requests]]
 * [[Slack|Slack]]
 * [[Appendix|Appendix]]
-
-### Release Planning
-
-* [[Give|Give Release Planning]]
-* [[Recurring Donations|Recurring Donations Release Planning]]
-* [[Square|Square Release Planning]]
-* [[Stripe|Stripe Release Planning]]
