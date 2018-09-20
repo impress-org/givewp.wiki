@@ -100,9 +100,9 @@ With consistent label usage, a team member should be able to open the issues at 
 Labels include:
 
 - `Epic` - auto-generated label by ZenHub and only used for epics
-- `high-priority` - signals need for attention in the next sprint
+- `high-priority` - signals need for attention in the next sprint or first availability
 - `needs-feedback` - signals need for general team discussion
 - `needs-design-feedback` - signals need for design feedback
 - `needs-dev-feedback` - signals need for developer feedback
 - `needs-docs` - signals need for new documentation
-- `urgent` - signals need for immediate attention in the current sprint (reserved for critical bugs that are breaking live sites)
+- `urgent` - signals need for immediate attention in the current sprint (reserved for critical bugs that are breaking live sites or features on live sites)
