@@ -1,4 +1,10 @@
-## Format
+## What is a Commit Message
+
+A commit message describes a single logical change that may affect one or more files.
+
+## Commit Message Format
+
+Each commit message should include a `<type>:` prefix and `<subject line`>. Additional information may be provided with blank lines clearly separating subject line, body, and footer.
 
 ```
 <type>: <subject line>
@@ -10,9 +16,7 @@ The issue is resolved by...
 <footer>
 ```
 
-Each commit message should follow the format above with blank lines clearly separating subject line and body.
-
-## Examples
+## Commit Message Examples
 
 - `chore: enable sourcemaps in UglifyJS`
 - `doc: add missing `@since` tags`
