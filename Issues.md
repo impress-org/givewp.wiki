@@ -46,9 +46,9 @@ A great issue proposes a change _and_ defines the conditions necessary to accept
 
 Each issue may contain one or more types of acceptance criteria:
 
-- **Functional Criteria** - identify behavior related to user tasks, functions, or business processes
-- **Non-functional Criteria** - identify non-functional conditions such as design standards or documentation
-- **Performance Criteria** - identify performance-related conditions that must be true
+- **Functional Criteria** - behavior related to user tasks, functions, or business processes
+- **Non-functional Criteria** - non-functional conditions such as design standards or documentation
+- **Performance Criteria** - performance-related conditions that must be true
 
 ## Closing an Issue
 
