@@ -90,19 +90,3 @@ _Needs detail._
 ### Release
 
 A release indicates progress and velocity of development towards a set of defined goals.
-
-### Labels
-
-Labels indicate action needed from fellow team members to assist in achieving a goal.
-
-With consistent label usage, a team member should be able to open the issues at any time and see where help is needed. Labels will be conistent across all repositories. Do not add your own labels.
-
-Labels include:
-
-- `Epic` - auto-generated label by ZenHub and only used for epics
-- `high-priority` - signals need for attention in the next sprint or first availability
-- `needs-feedback` - signals need for general team discussion
-- `needs-design-feedback` - signals need for design feedback
-- `needs-dev-feedback` - signals need for developer feedback
-- `needs-docs` - signals need for new documentation
-- `urgent` - signals need for immediate attention in the current sprint (reserved for critical bugs that are breaking live sites or features on live sites)
