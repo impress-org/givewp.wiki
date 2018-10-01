@@ -1,10 +1,8 @@
 ## What is a Label?
 
-A label indicates the status of an issue and signals action needed from fellow team members to achieve a goal.
+A label indicates the status of an issue and may signal action needed from fellow team members to satisfy the acceptance criteria.
 
-With consistent label usage, a team member should be able to open the issues at any time and see where help is needed. Labels will be consistent across all repositories. Do not add your own labels.
-
-Labels include:
+## Labels
 
 - `Epic` - auto-generated label by ZenHub and only used for epics
 - `high-priority` - signals need for attention in the next sprint
