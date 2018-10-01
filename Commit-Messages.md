@@ -36,4 +36,4 @@ The issue is resolved by...
 ## DO NOT
 
 1. Do not end subject lines with a period.
-2. Do not exceed 72 characters in subject lines or body text.
+2. Do not exceed 50 characters in subject lines or body text.
