@@ -15,5 +15,5 @@
 * [[Pull Requests|Pull Requests]]
 * [[Sprints|Sprints]]
 * [[Releases|Releases]]
-* [[Slack & GitHub|Slack & GitHub]]
+* [[Slack vs. GitHub|Slack vs. GitHub]]
 * [[Appendix|Appendix]]
