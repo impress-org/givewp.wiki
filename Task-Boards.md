@@ -1,6 +1,6 @@
 ## What is a Task Board?
 
-A task board is a board of issues representing all current and potential work associated with the project.
+A task board is a board of issues representing all current and potential work associated with the project. The Development Team at GiveWP uses ZenHub to generate task boards based on GitHub issues.
 
 ## Issue Priority
 
