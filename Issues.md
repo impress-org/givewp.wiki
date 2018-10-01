@@ -29,11 +29,32 @@ Each issue starts with a user story that communicates the goal from the perspect
 
 As a `<type of user>`, I want `<some goal>` so that `<some reason>`.
 
-## User Story Examples
+### User Story Examples
 
 - As a donor, I want Apple Pay support so that I can complete mobile transactions faster.
 - As an accountant, I want to export quarterly donations so I can import them into bookkeeping software.
 - As a developer, I want to disable CSS so I can provide my own custom styles.
+
+## Acceptance Criteria
+
+A great issue proposes a change _and_ defines the conditions necessary to accept that change. These conditions, known as acceptance criteria, must be true in order to accept the change and close the issue. There is no partial acceptance; either a criterion is met or it is not.
+
+- Acceptance criteria DO clearly define the conditions of satisfaction.
+- Acceptance criteria DO NOT prescribe solutions to achieve these conditions.
+
+### Types of Acceptance Criteria
+
+Each issue may contain one or more types of acceptance criteria:
+
+- **Functional Criteria** - identify behavior related to user tasks, functions, or business processes
+- **Non-functional Criteria** - identify non-functional conditions such as design standards or documentation
+- **Performance Criteria** - identify performance-related conditions that must be true
+
+### Acceptance Criteria Examples
+
+- [ ] Something happens when an action is taken.
+- [ ] Something does not happen when an action is taken.
+- [ ] Fixing behavior in Component A does not affect existing behavior in Component B.
 
 ## DO
 
