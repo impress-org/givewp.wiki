@@ -1,4 +1,4 @@
-## What is a Commit Message
+## What is a Commit Message?
 
 A commit message describes a single logical change that may affect one or more files.
 
