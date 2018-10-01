@@ -23,13 +23,15 @@ The following template can be pasted into Slack and customized. Omit `Blockers` 
  
 ```md
 *Yesterday*
-⚫️<link to GitHub PR> - brief description of the PR that is ready for QA
-🔵<link to GitHub issue> - brief description of yesterday's progress on the issue
+
+⚫️ <link to GitHub PR> - brief description of the PR that is ready for QA
+🔵 <link to GitHub issue> - brief description of yesterday's progress on the issue
 
 *Today*
-🔵<link to GitHub issue to begin the day>
-⚪️<link to GitHub issue to be started later today>
+
+🔵 <link to GitHub issue to begin the day>
+⚪️ <link to GitHub issue to be started later today>
 
 *Blockers*
-🔴<link to blocked GitHub issue> - @ mention user who can help unblock issue
+🔴 <link to blocked GitHub issue> - @ mention user who can help unblock issue
 ```
