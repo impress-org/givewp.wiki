@@ -50,6 +50,10 @@ Each issue may contain one or more types of acceptance criteria:
 - **Non-functional Criteria** - identify non-functional conditions such as design standards or documentation
 - **Performance Criteria** - identify performance-related conditions that must be true
 
+## Closing an Issue
+
+An issue may be closed automatically via pull request or manually if the issue is no longer being pursued. When manually closing an issue, an explanation must be provided as a comment. If a team member disagrees with the issue's closure, then it may be re-opened with a new comment providing further explanation.
+
 ### Acceptance Criteria Examples
 
 - [ ] Something happens when an action is taken.
