@@ -1,3 +1,5 @@
+## When to Use Slack vs. GitHub
+
 Nearly all team communication happens in either Slack or GitHub. Each issue, commit, and pull request made on GitHub is echoed in the Slack `#development` channel. With similar content communicated in both Slack and GitHub, it's important to differentiate the roles of each tool in development:
 
 - **Slack** - Best used for temporary discussion of details that require back-and-forth conversation before arriving at a conclusion.
