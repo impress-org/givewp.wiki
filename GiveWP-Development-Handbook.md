@@ -2,7 +2,7 @@
 
 This handbook defines the standards by which GiveWP developers and contributors may work together to maintain and improve the code base over time.
 
-The GiveWP approach to development can be described as a goal-oriented [agile workflow](https://en.wikipedia.org/wiki/Agile_software_development). This workflow leverages aspects of [Scrum](https://en.wikipedia.org/wiki/Scrum_(software_development)) and [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)) frameworks with a focus on transparency, inspection, and adaptation. The goal is to release usable code more frequently with continual testing along the way.
+The GiveWP approach to development can be described as a modified [agile workflow](https://en.wikipedia.org/wiki/Agile_software_development). This workflow leverages aspects of [Scrum](https://en.wikipedia.org/wiki/Scrum_(software_development)) and [Kanban](https://en.wikipedia.org/wiki/Kanban_(development)) frameworks with a focus on transparency, inspection, and adaptation. The goal is to release usable code more frequently with continual testing along the way.
 
 ## Agile Development Principles
 
