@@ -8,9 +8,9 @@ Each pull request title should include the `issue title` followed by the `issue 
 
 ## Examples
 
-Given an issue number `123` and issue title `fix(form): improve vertical rhythm`, the relevant pull request should be named:
+Given an issue number `123` and issue title `fix: improve vertical rhythm`, the relevant pull request should be named:
 
-`fix(form): improve vertical rhythm #123`
+`fix: improve vertical rhythm #123`
 
 ## DO
 
