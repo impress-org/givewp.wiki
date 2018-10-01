@@ -4,7 +4,7 @@ An issue represents a proposed change to the project's code base.
 
 ## Issue Templates
 
-Issue templates provide predefined sections catered to two types of changes:
+Issue templates provide predefined sections for the two most common types of change requests:
 
 1. Bug report - a description of existing functionality that is not working as expected
 2. Feature request - a description of new functionality that does not yet exist
