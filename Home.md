@@ -8,9 +8,9 @@ New to GiveWP? Our [Readme](https://github.com/WordImpress/Give/blob/master/READ
 
 Our [Contribution Guidelines](https://github.com/WordImpress/Give/blob/master/CONTRIBUTING.md) ensure that contributors and team members alike follow consistent workflows that make open-source collaboration as seamless as possible.
 
-## [[Git Communication Standards|Git Communication Standards]]
+## [[GiveWP Development Handbook|GiveWP Development Handbook]]
 
-When collaborating through Git and GitHub, it's important that everyone contributing to GiveWP communicates according to our [[Git Communication Standards|Git Communication Standards]]. Issues, commit messages, pull requests, and more are covered in these guidelines.
+This [[GiveWP Development Handbook|GiveWP Development Handbook]] defines the standards by which GiveWP developers and contributors may work together to maintain and improve the code base over time.
 
 ## [GiveWP Developers Blog](http://developers.givewp.com/)
 
