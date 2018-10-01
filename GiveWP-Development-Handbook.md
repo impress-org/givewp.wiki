@@ -1,4 +1,4 @@
-## Welcome
+## Introduction
 
 This handbook defines the standards by which GiveWP developers and contributors may work together to maintain and improve the code base over time.
 
