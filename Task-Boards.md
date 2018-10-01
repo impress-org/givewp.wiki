@@ -44,6 +44,6 @@ The `Ready for QA` pipeline holds issues that are ready for review with an assoc
 
 The `Docs` pipeline holds issues strictly limited to documentation. It is helpful to keep these issues separate from development-related issues since they are often addressed by the Support Team.
 
-## Closed
+### Closed
 
 The `Closed` pipeline holds all issues that have been closed for any reason. Issues in this pipeline may be reopened if necessary.
