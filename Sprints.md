@@ -2,8 +2,10 @@
 
 A sprint represents a timeboxed effort towards a group of goals.
 
-## Characteristics of a Sprint
+## Characteristics of a GiveWP Sprint
 
+- Sprints typically last two weeks or 10 working days.
+- Each developer is responsible for about 50 story points in an average sprint.
 - Once a sprint begins, issues should remain fixed, with exceptions for urgent hotfixes.
 - Sprints begin with a sprint kickoff and end with a sprint retrospective.
 - Sprints are mirrored in GitHub through Milestones.
@@ -12,13 +14,13 @@ A sprint represents a timeboxed effort towards a group of goals.
 
 During a sprint, the task board is at the center of everything you'll do.
 
-1. Bookmark the sprint milestone with the appropriate filters for easy access.
-2. Drag and drop issues into correct pipelines as you progress.
-3. Hide distracting clutter on your board using filters.
+1. Bookmark the URL of the sprint on the task board with the appropriate filters for easy access.
+2. Drag and drop issues into correct pipelines as progress is made.
+3. Hide distracting clutter on the tasks board using filters.
 
 ## Sprint Kickoffs
 
-Before a sprint begins we meet to discuss the goal of the sprint and what issues are contained within it. 
+Before a sprint begins, the team meets to discuss the goal of the sprint and the issues it contains. 
 
 ### Testing and QA during a sprint
 
@@ -33,5 +35,3 @@ When the sprint finishes, the team discusses whether the sprint matched its defi
 ### Leftover Work 
 
 Work not completed during a sprint is reviewed and either moved to the next sprint or returned to the Product Backlog for future consideration if priorities have changed.
-
-
