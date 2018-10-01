@@ -1,17 +1,19 @@
-### Development Workflow
+[[Home|Home]]
 
-* [[Overview|Development Workflow Overview]]
+### Development Handbook
+
+* [[Introduction|GiveWP Development Handbook]]
 * [[Getting Started|Getting Started]]
-* [[Releases|Releases]]
-* [[Sprints|Sprints]]
-* [[Story Points|Story Points]]
-
-### Communication Standards
-
-* [[Overview|Git Communication Standards]]
+* [[Daily Standups| Daily Standups]]
+* [[Task Boards|Task Boards]]
 * [[Prefixes|Prefixes]]
 * [[Issues|Issues]]
+* [[Epics|Epics]]
+* [[Story Points|Story Points]]
+* [[Labels|Labels]]
 * [[Commit Messages|Commit Messages]]
 * [[Pull Requests|Pull Requests]]
-* [[Slack|Slack]]
+* [[Sprints|Sprints]]
+* [[Releases|Releases]]
+* [[Slack & GitHub|Slack & GitHub]]
 * [[Appendix|Appendix]]
