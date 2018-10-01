@@ -31,11 +31,13 @@ Use [Slack Message Threads](https://get.slack.help/hc/en-us/articles/11500076992
 
 Use this template when summarizing a Slack chat in GitHub.
 
-> **Slack Chat Summary**  
->  
-> Participants: @devinwalker, @ravinderk  
-> Topic: {the purpose for the chat}  
-> Result: {decisions, next steps, etc.}
+```md
+## Slack Chat Summary
+
+Participants: @devinwalker, @ravinderk  
+Topic: {the purpose for the chat}  
+Result: {decisions, next steps, etc.}
+```
 
 ## Calls
 
@@ -56,11 +58,13 @@ Use [Slack Calls](https://get.slack.help/hc/en-us/articles/115003498363) to:
 
 Use this template when summarizing a Slack call in GitHub.
 
-> **Slack Call Summary**  
->  
-> Participants: @devinwalker, @ravinderk  
-> Topic: {the purpose for the call}  
-> Result: {decisions, next steps, etc.}
+```md
+## Slack Call Summary
+
+Participants: @devinwalker, @ravinderk  
+Topic: {the purpose for the call}  
+Result: {decisions, next steps, etc.}
+```
 
 ## Preserving Slack Activity in GitHub
 
