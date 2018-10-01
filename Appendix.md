@@ -1,4 +1,4 @@
-The following resources and project guidelines were influential in the development of the Git Communication Standards.
+The following resources and project guidelines were influential in the development of the Development Handbook.
 
 ## Resources
 
