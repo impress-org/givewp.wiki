@@ -1,7 +1,7 @@
 ## Format
 
 ```
-<type>(<scope>): <subject line>
+<type>: <subject line>
 
 The motivation for this change is...
 
@@ -14,15 +14,15 @@ Each commit message should follow the format above with blank lines clearly sepa
 
 ## Examples
 
-- ``build(webpack): set `sourcemap: true` in UglifyJS plugin``
-- ``doc(donor): add missing `@since` tags throughout class``
-- ``feat(admin-report): migrate methods from `[give_totals]` shortcode``
-- `style(donation): correct indentation`
-- `fix(donation): ensure PHP 5.3 compatibility in array syntax`
+- `chore: enable sourcemaps in UglifyJS`
+- `doc: add missing `@since` tags`
+- `feat: migrate methods from `[give_totals]` shortcode`
+- `format: correct indentation`
+- `fix: ensure PHP 5.3 compatibility in array syntax`
 
 ## DO
 
-1. Begin each commit message with a `<type>(<scope>):` prefix.
+1. Begin each commit message with a prefix.
 2. Use the [imperative mood](https://chris.beams.io/posts/git-commit/#imperative).
 3. Separate subject line from body with a blank line.
 4. Add an optional message body to explain the motivation for the change and how you resolved it. 
