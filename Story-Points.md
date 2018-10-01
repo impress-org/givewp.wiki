@@ -21,7 +21,7 @@ The initial estimate is defined during sprint planning by the Product Owner and/
 
 ### `5` Story Points
 
-- Suitable for mid-sized goals that might take a half day to complete.
+- Suitable for mid-sized goals that take no longer than a day to complete.
 - The solution may require some research and planning, but the general direction is known.
 
 #### Example
@@ -58,3 +58,7 @@ The initial estimate should be updated in the following situations:
 - The assigned developer feels the initial estimate was inaccurate after learning more about the required solution.
 - The assigned developer or Scrum Master finds that multiple rounds of feedback and revisions warrants a higher estimate.
 - The assigned developer completes the issue and realizes that the issue was more complex than initially thought.
+
+## Estimating Issues with Unknown Complexity
+
+In some cases the complexity of an issue is not known at the time of creation or assignment. In these cases, the issue should begin with 3 story points to account for the required research. The assigned developer must update the estimate once the issue is better understood.
