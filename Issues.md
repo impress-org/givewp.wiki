@@ -1,16 +1,39 @@
-## Format
+## What is an Issue?
+
+An issue represents a proposed change to the project's code base.
+
+## Issue Templates
+
+Issue templates provide predefined sections catered to two types of changes:
+
+1. Bug report - a description of existing functionality that is not working as expected
+2. Feature request - a description of new functionality that does not yet exist
+
+## Issue Title
 
 `<type>: <subject line>`
 
-Each issue should include a prefix with `<type>:` followed by a `<subject line>`.
+Each issue title should include a prefix with `<type>:` followed by a `<subject line>`.
 
-## Examples
+### Issue Title Examples
 
 - `chore: add JS sourcemaps`
 - `doc: improve clarity of DocBlocks`
 - `feat: add summary report for all forms`
 - `format: apply WordPress Coding Standards`
 - `fix: prevent white screen after donation` 
+
+## User Story
+
+Each issue starts with a user story that communicates the goal from the perspective of specific type of user. Every user story includes three key elements formatted as follows:
+
+As a `<type of user>`, I want `<some goal>` so that `<some reason>`.
+
+## User Story Examples
+
+- As a donor, I want Apple Pay support so that I can complete mobile transactions faster.
+- As an accountant, I want to export quarterly donations so I can import them into bookkeeping software.
+- As a developer, I want to disable CSS so I can provide my own custom styles.
 
 ## DO
 
