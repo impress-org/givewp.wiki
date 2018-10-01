@@ -61,4 +61,4 @@ The initial estimate should be updated in the following situations:
 
 ## Estimating Issues with Unknown Complexity
 
-In some cases the complexity of an issue is not known at the time of creation or assignment. In these cases, the issue should begin with 3 story points to account for the required research. The assigned developer must update the estimate once the issue is better understood.
+In some cases the complexity of an issue is not known at the time of creation or assignment. In these cases, the issue should begin with `3` story points to account for the required research. The assigned developer must update the estimate once the issue is better understood.
