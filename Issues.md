@@ -2,7 +2,7 @@
 
 `<type>: <subject line>`
 
-Each issue should include a prefix with `type:` followed by a `subject line`.
+Each issue should include a prefix with `<type>:` followed by a `<subject line>`.
 
 ## Examples
 
