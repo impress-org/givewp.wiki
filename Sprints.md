@@ -2,6 +2,12 @@
 
 A sprint represents a timeboxed effort towards a group of goals.
 
+## Characteristics of a Sprint
+
+- Once a sprint begins, issues should remain fixed, with exceptions for urgent hotfixes.
+- Sprints begin with a sprint kickoff and end with a sprint retrospective.
+- Sprints are mirrored in GitHub through Milestones.
+
 ## Viewing a Sprint
 
 During a sprint, the task board is at the center of everything you'll do.
