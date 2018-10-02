@@ -12,7 +12,7 @@ Each issue, commit message, and pull request should include a prefix that commun
 
 The type of change within the prefix is always required. For consistency, the available types to choose from are limited to the following:
 
-- `chore` - a task related to maintenance (builds, versions, releases, etc.); no production code change
+- `chore` - a task related to maintenance (builds, releases, etc.); no production code change
 - `doc` - a change to inline or standalone documentation
 - `feat` - a new feature; functionality that did not exist before
 - `fix` - a bug fix; an improvement to existing functionality that did not meet expectations
