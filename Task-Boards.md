@@ -4,9 +4,11 @@ A task board is a board of issues representing all current and potential work as
 
 ## Issue Priority
 
-The issues in each pipeline are ordered by priority with the highest-priority issues at the top. Team members should proceed through their issues by removing an issue from the top of the `Sprint Backlog` and moving it to `in Progress`.
+The issues in each pipeline are ordered by priority with the highest-priority issues at the top. Team members should proceed through their issues by removing an issue from the top of the `Sprint Backlog` and moving it to `In Progress`.
 
 ## Pipelines
+
+Each pipeline on the board represents a stage in the development process. Issues generally proceed from left to right on the task board as progress is made towards completion.
 
 ### New Issues
 
