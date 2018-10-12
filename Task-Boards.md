@@ -16,7 +16,7 @@ The `New Issues` pipeline is the starting point of a newly created issue which r
 
 ### Icebox
 
-The `Icebox` holds low-priority issues that may be addressed some day.
+The `Icebox` holds low-priority issues that may be addressed some day. Generally these issues don't enter development unless conditions change such as additional customer interest or the removal of a technical barrier.
 
 ### Epics
 
@@ -24,11 +24,11 @@ The `Epics` pipeline holds large, multi-issue epics so that they can be accessed
 
 ### Product Backlog (GitHub issues without a Milestone)
 
-The `Product Backlog` holds issues that are next in line for development. This pipeline represents work that the team has committed to completing, but has not yet set a timeframe for completion.
+The `Product Backlog` holds issues that are next in line for development. This pipeline represents work that the team has committed to completing, but has not yet set a timeframe for completion. Issues in this pipeline that are labeled `high-priority` will be highly considered for inclusion in the next sprint.
 
 ### Sprint Backlog (GitHub issues with a Milestone)
 
-The `Sprint Backlog` holds issues that are assigned to developers in the current sprint. This pipeline represents work the team has committed to completing in a given period of time.
+The `Sprint Backlog` holds issues that are assigned to developers in the current sprint. This pipeline represents work the team has committed to completing in a two-week period of time but does not guarantee completion by the end of the sprint.
 
 ### In Progress
 
