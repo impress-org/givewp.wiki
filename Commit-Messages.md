@@ -20,7 +20,7 @@ The issue is resolved by...
 
 - `chore: enable sourcemaps in UglifyJS`
 - `doc: add missing `@since` tags`
-- `feat: migrate methods from `[give_totals]` shortcode`
+- `feat: add `[give_totals]` shortcode`
 - `format: correct indentation`
 - `fix: ensure PHP 5.3 compatibility in array syntax`
 
