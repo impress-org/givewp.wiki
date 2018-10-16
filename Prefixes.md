@@ -4,7 +4,7 @@ A prefix indicates the type of change associated with an issue, commit, or pull 
 
 ## Prefix Format
 
-`<type>:`
+`<type>: <issue title|commit message>`
 
 Each issue, commit message, and pull request should include a prefix that communicates the type of change. The lowercase prefix begins with `type` followed by a colon and a space.
 
