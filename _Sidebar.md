@@ -4,7 +4,7 @@
 
 * [[Introduction|GiveWP Development Handbook]]
 * [[Getting Started|Getting Started]]
-* [[Daily Standups| Daily Standups]]
+* [[Status Updates| Status Updates]]
 * [[Task Boards|Task Boards]]
 * [[Prefixes|Prefixes]]
 * [[Issues|Issues]]
