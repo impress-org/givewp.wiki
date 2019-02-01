@@ -33,7 +33,9 @@ A status update is not necessary when:
 ```md
 ## Status Update
 
-Today I...{researched/planned/developed/etc.}
+Today I...{summary of research/planning/development for the day}
+
+{additional paragraphs and headings as needed}
 
 ### Blockers (optional)
 
