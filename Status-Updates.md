@@ -1,0 +1,49 @@
+## What is a Status Update?
+
+Status updates allow developers to share progress or partial solutions for GitHub issues that are still under development.
+
+## What Does a Status Update Include?
+
+A status update should include:
+
+- The developer's activity for the day, including the following:
+    - Research on the issue in the form of documentation, support tickets, related examples, etc.
+    - Code snippets or pseudo-code to help communicate the direction of development
+    - Acceptance criteria that have been satisfied to date
+- Blockers that may be preventing progress with team members tagged for notification
+- Next steps (required)
+
+## When to Post a Status Update
+
+A status update is appropriate when:
+
+- The developer is ending their work day but does not yet have a pull request ready to open.
+- The developer made a key discovery that would immediately benefit the team.
+- The initial story point estimate is increased due to complexity of the issue.
+
+## When NOT to Post a Status Update
+
+A status update is not necessary when:
+
+- The developer has already opened a pull request for the issue. In this case, the PR should effectively communicate the status.
+- The developer just started the issue and has no significant updates to share.
+
+## Status Update Template
+
+```md
+## Status Update
+
+Today I...{researched/planned/developed/etc.}
+
+### Blockers (optional)
+
+- 
+- 
+- 
+
+### Next Steps (required)
+
+1.
+2.
+3.
+```
