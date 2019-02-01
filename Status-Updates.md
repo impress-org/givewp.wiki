@@ -7,7 +7,7 @@ Status updates allow developers to share progress or partial solutions for GitHu
 A status update should include:
 
 - The developer's activity for the day, including the following:
-    - Research on the issue in the form of documentation, support tickets, related examples, etc.
+    - Research in the form of documentation, support tickets, related examples, etc.
     - Code snippets or pseudo-code to help communicate the direction of development
     - Acceptance criteria that have been satisfied to date
 - Blockers that may be preventing progress with team members tagged for notification
