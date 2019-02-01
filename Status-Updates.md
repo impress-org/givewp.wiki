@@ -1,6 +1,6 @@
 ## What is a Status Update?
 
-Status updates allow developers to share progress or partial solutions for GitHub issues that are still under development.
+Status updates allow developers to share progress or partial solutions for GitHub issues that are still under development. While most issues are resolved through changes to the project's code base, status updates provide context necessary to understand _how_ and _why_ the team decided on those changes.
 
 ## What Does a Status Update Include?
 
