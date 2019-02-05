@@ -2,7 +2,7 @@
 
 Status updates allow developers to share progress or partial solutions for GitHub issues that are still under development. While most issues are resolved through changes to the project's code base, status updates provide context necessary to understand _how_ and _why_ the team decided on those changes.
 
-## What Does a Status Update Include?
+## What Should a Status Update Include?
 
 A status update should include:
 
@@ -28,6 +28,14 @@ A status update is not necessary when:
 - The developer has already opened a pull request for the issue. In this case, the PR should effectively communicate the status.
 - The developer just started the issue and has no significant updates to share.
 
+## Handling Blockers
+
+When a blocker is documented:
+
+- The developer writing the status update tags the team member responsible for removing the blocker.
+- The issue is moved to the Blocked pipeline.
+- Once the blocker is cleared, the issue is moved back to the Sprint Backlog.
+
 ## Status Update Template
 
 ```md
@@ -37,7 +45,7 @@ Today I...{summary of research/planning/development for the day}
 
 ### Blockers (optional)
 
-- 
+- @kevinwhoffman - I need clarification on...
 - 
 - 
 
