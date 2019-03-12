@@ -25,6 +25,18 @@ Given an issue number `123` and issue title `fix: improve vertical rhythm`, the 
 
 `fix: improve vertical rhythm #123`
 
+## Branches
+
+Pull requests are generated from the comparison of two branches.
+
+### Assigned Issues
+For pull requests that correspond to an issue, the branch should follow the `issue/<issue number>` naming convention. So if the issue is `123` the pull request branch would be `issue/123`. The branch to compare against is derived from the issue's assigned release. If the release is 1.3.0, then compare against the `release/1.3.0` branch to generate the pull request. If no such branch exists or a release isn't assigned to the issue, reach out to a senior developer.
+
+### Hot Fixes
+If a pull request is being quickly made to fix an urgent problem, the convention is `hotfix/brief-problem-title`. Ask a senior developer which release branch this should be compared against to generate the pull request.
+
+Once the pull request is merged, the development branch will be deleted.
+
 ## DO
 
 1. Begin each pull request title with the relevant issue's title.
