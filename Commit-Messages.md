@@ -30,7 +30,7 @@ The issue is resolved by...
 2. Use the [imperative mood](https://chris.beams.io/posts/git-commit/#imperative).
 3. Separate subject line from body with a blank line.
 4. Add an optional message body to explain the motivation for the change and how you resolved it. 
-5. Add an optional footer if the issue is meant to close an issue (e.g. `Closes #123`) or use it to document breaking changes.
+5. Add an optional footer if the commit is meant to close an issue (e.g. `Closes #123`) or use it to document breaking changes.
 6. Wrap any code, such as `Class_Name`, `method()`, `$property`, `$variable`, or `@tag`, in backticks.
 
 ## DO NOT
