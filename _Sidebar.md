@@ -6,7 +6,6 @@
 * [[Getting Started|Getting Started]]
 * [[Status Updates| Status Updates]]
 * [[Task Boards|Task Boards]]
-* [[Prefixes|Prefixes]]
 * [[Issues|Issues]]
 * [[Epics|Epics]]
 * [[Story Points|Story Points]]
