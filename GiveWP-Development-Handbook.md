@@ -27,7 +27,6 @@ GiveWP's development workflow borrows heavily from agile development with some t
 
 Adhering to the standards within this handbook will result in:
 
-- Better indication of the type and scope of changes through the use of [[prefixes|Prefixes]].
 - Improved clarity of the relationship between [[issues|Issues]], [[commit messages|Commit Messages]], and [[pull requests|Pull Requests]].
 - Faster comprehension of changes without having to dig into the code.
 - Reduced difficulty of naming things through formal guidelines.
