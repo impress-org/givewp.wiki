@@ -5,5 +5,6 @@ WIP
 * Donation Form Template API
 * Donation Form Design API
 * Visual Form Builder API
+* Query Builder
 * Models & Repositories
 * Service Providers
