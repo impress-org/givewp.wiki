@@ -1,6 +1,8 @@
 [[Home|Home]]
+### GiveWP Developer Documentation
+* [[Internal APIs|Internal APIs]]
 
-### Development Handbook
+### Product Development Handbook
 
 * [[Introduction|GiveWP Development Handbook]]
 * [[Getting Started|Getting Started]]
