@@ -12,6 +12,66 @@ Script loading order:
 5. Payment gateway scripts
 6. Donation form app
 
+### Donation Form Rendering Actions
+
+***
+
+### `givewp_donation_form_schema`
+```
+/**
+ * This is the entry point for the donation form schema, after it was built from blocks via the visual form builder.
+ *
+ * @param Give\Framework\FieldsAPI\DonationForm $form
+ * @param int $formId
+ * @param array $blockNodeRelationships
+ */
+do_action('givewp_donation_form_schema', $form, $formId, $blockNodeRelationships);
+```
+
+
+### `givewp_donation_form_enqueue_scripts`
+
+```
+/**
+ * This is the entry point for enqueuing scripts into the GiveWP donation form rendering process using the native WordPress wp_enqueue_script. 
+ * This is typically used for creating a custom field template
+ */
+do_action('givewp_donation_form_enqueue_scripts');
+```
+
+### `givewp_donation_form_block_render`
+
+```
+/**
+* Filter the custom field for a specific block.
+*
+* @param Node|null $customField The custom field.
+* @param BlockModel $block The block model.
+* @param int $blockIndex The block index.
+* @param int $formId The form ID.
+* @return Node|null
+*/
+$customField = apply_filters(
+    "givewp_donation_form_block_render_{$blockName}",
+    $customField,
+    $block,
+    $blockIndex,
+    $formId
+);
+```
+
+
+### `givewp_donation_confirmation_receipt_viewing`
+
+```
+/**
+ * Fires before the donation confirmation receipt view is rendered.
+ *
+ * @param Give\Donations\Models\Donation $donation
+ */
+do_action('givewp_donation_confirmation_receipt_viewing', $donation);
+```
+
 ## Donation Form Processing
 
 When a donation form has been submitted, it goes through a series of processing steps.
@@ -93,15 +153,4 @@ do_action('givewp_donation_form_processing_donor_created', $donor, $formId);
  * @param Give\Subscriptions\Models\Subscription|null $subscription
  */
 do_action('givewp_donation_form_processing_custom_fields_stored', $form, $customFields, $donation, $subscription)
-```
-
-### `givewp_donation_confirmation_receipt_viewing`
-
-```
-/**
- * Fires before the donation confirmation receipt view is rendered.
- *
- * @param Give\Donations\Models\Donation $donation
- */
-do_action('givewp_donation_confirmation_receipt_viewing', $donation);
 ```
