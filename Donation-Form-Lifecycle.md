@@ -1,7 +1,26 @@
 ## Donation Form Lifecycle Visual
 WIP
 
-## Donation Form Lifecycle Hooks
+## Donation Form Rendering
+WIP
+
+## Donation Form Processing
+
+When a donation form has been submitted, it goes through a series of processing steps.
+1. The form request is validated (including all fields) and will exit with errors if anything is not valid.
+3. Determine the donor associated with the form request. Either retrieve an existing donor or create a new one.
+4. Determine if donation type is one-time or subscription (recurring)
+5. Create a donation model (and subscription model if donation type is subscription) with status(es) of pending
+6. Persist custom fields and field api scopes
+6. Request moves to the Payment Gateway including the following data: donation model, subscription model (if applicable), and gateway data
+7. Payment gateway processes the donation and/or subscription using their API and is responsible for completing the form request.  Some gateways need to finish their request via a webhook and will mark the donation in a processing status until then.
+8. When completed successfully, the donation form will navigate to the donation confirmation view.
+
+### Donation Form Processing Actions
+
+
+***
+
 
 
 ### `givewp_donation_form_processing_start`
