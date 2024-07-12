@@ -2,7 +2,7 @@
 WIP
 
 ## Donation Form Rendering
-Our donation form is a react application. On the server, we construct a form schema using our Fields API, which is later converted to JSON for the front-end to consume.  The rendering process uses a unique _cascading_ scripts approach, utilizing our form template API.
+Our donation form is a react application. On the server, we construct a form schema using our Fields API, which is later converted to JSON for the front-end to consume.  In GiveWP 3.0+ we build our forms using our visual form builder, storing our blocks and settings in the database as JSON.  The form schema is generated based on these blocks and settings from the form builder. The final rendering process in the browser uses a unique _cascading_ scripts approach, utilizing our form template API.
 
 Script loading order:
 1. Dependencies like React from WordPress
@@ -12,7 +12,7 @@ Script loading order:
 5. Payment gateway scripts
 6. Donation form app
 
-### Donation Form Rendering Actions
+### Donation Form Rendering Hooks
 
 ***
 
@@ -43,13 +43,13 @@ do_action('givewp_donation_form_enqueue_scripts');
 
 ```
 /**
-* Filter the custom field for a specific block.
+* This filter is for converting a custom form builder block into a Fields API Node.
 *
-* @param Node|null $customField The custom field.
-* @param BlockModel $block The block model.
+* @param Give\Framework\FieldsAPI\Contracts\Node|null $customField The custom field.
+* @param Give\Framework\Blocks\BlockModel $block The block model.
 * @param int $blockIndex The block index.
 * @param int $formId The form ID.
-* @return Node|null
+* @return Give\Framework\FieldsAPI\Contracts\Node|null
 */
 $customField = apply_filters(
     "givewp_donation_form_block_render_{$blockName}",
