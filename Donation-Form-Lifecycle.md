@@ -1,5 +1,8 @@
 ## Donation Form Lifecycle Visual
-WIP
+[Donation Form Lifecycle Visual.pdf](https://github.com/user-attachments/files/16197741/Donation.Form.Lifecycle.Visual.pdf)
+
+![Donation Form Lifecycle Visual](https://github.com/user-attachments/assets/56c52034-7106-45c9-b135-3a26a600146d)
+
 
 ## Donation Form Rendering
 Our donation form is a react application. On the server, we construct a form schema using our Fields API, which is later converted to JSON for the front-end to consume.  In GiveWP 3.0+ we build our forms using our visual form builder, storing our blocks and settings in the database as JSON.  The form schema is generated based on these blocks and settings from the form builder. The final rendering process in the browser uses a unique _cascading_ scripts approach, utilizing our form template API.
