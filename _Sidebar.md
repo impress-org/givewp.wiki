@@ -1,7 +1,7 @@
 [[Home|Home]]
 ### GiveWP Developer Documentation
 * [[Internal APIs|Internal APIs]]
-* [[Donation Form Lifecycle|GiveWP Donation Form Lifecycle]]
+* [[Donation Form Lifecycle|Donation Form Lifecycle]]
 
 ### Product Development Handbook
 
