@@ -2,7 +2,15 @@
 WIP
 
 ## Donation Form Rendering
-WIP
+Our donation form is a react application. On the server, we construct a form schema using our Fields API, which is later converted to JSON for the front-end to consume.  The rendering process uses a unique _cascading_ scripts approach, utilizing our form template API.
+
+Script loading order:
+1. Dependencies like React from WordPress
+2. Our donation form registrar scripts (including gateways and form templates)
+3. Form design layout scripts (classic, multi-step, etc.)
+4. Form extension scripts (fee recovery, form field manager, etc.)
+5. Payment gateway scripts
+6. Donation form app
 
 ## Donation Form Processing
 
