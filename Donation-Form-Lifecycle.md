@@ -1,5 +1,3 @@
-# Donation Form Lifecycle
-
 ## Donation Form Lifecycle Visual
 WIP
 
@@ -75,8 +73,6 @@ do_action('givewp_donation_form_processing_custom_fields_stored', $form, $custom
 ```
 /**
  * Fires before the donation confirmation receipt view is rendered.
- *
- * @unreleased
  *
  * @param Give\Donations\Models\Donation $donation
  */
