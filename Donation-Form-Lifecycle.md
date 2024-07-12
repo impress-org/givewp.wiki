@@ -7,7 +7,7 @@ WIP
 ## Donation Form Processing
 
 When a donation form has been submitted, it goes through a series of processing steps.
-1. The form request is validated (including all fields) and will exit with errors if anything is not valid.
+1. Validate the form request (including all fields). Exit with errors if anything is not valid.
 3. Determine the donor associated with the form request. Either retrieve an existing donor or create a new one.
 4. Determine if donation type is one-time or subscription (recurring)
 5. Create a donation model (and subscription model if donation type is subscription) with status(es) of pending
