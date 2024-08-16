@@ -20,7 +20,7 @@ Script loading order:
 ***
 
 ### `givewp_donation_form_schema`
-```
+```php
 /**
  * This is the entry point for the donation form schema, after it was built from blocks via the visual form builder.
  *
@@ -34,7 +34,7 @@ do_action('givewp_donation_form_schema', $form, $formId, $blockNodeRelationships
 
 ### `givewp_donation_form_enqueue_scripts`
 
-```
+```php
 /**
  * This is the entry point for enqueuing scripts into the GiveWP donation form rendering process using the native WordPress wp_enqueue_script. 
  * This is typically used for creating a custom field template
@@ -44,7 +44,7 @@ do_action('givewp_donation_form_enqueue_scripts');
 
 ### `givewp_donation_form_block_render`
 
-```
+```php
 /**
 * This filter is for converting a custom form builder block into a Fields API Node.
 *
@@ -66,7 +66,7 @@ $customField = apply_filters(
 
 ### `givewp_donation_confirmation_receipt_viewing`
 
-```
+```php
 /**
  * Fires before the donation confirmation receipt view is rendered.
  *
@@ -96,7 +96,7 @@ When a donation form has been submitted, it goes through a series of processing 
 
 ### `givewp_donation_form_processing_start`
 
-```
+```php
 /**
  * Fires at the start of donation form processing, before any data is processed.
  *
@@ -110,7 +110,7 @@ do_action('givewp_donation_form_processing_start', $formData, $gatewayId);
 
 ### `givewp_donation_form_processing_donation_created`
 
-```
+```php
 /**
  * Fires after a donation is created during donation form processing.
  *
@@ -122,7 +122,7 @@ do_action('givewp_donation_form_processing_donation_created', $donation, $subscr
 
 ### `givewp_donation_form_processing_subscription_created`
 
-```
+```php
 /**
  * Fires after a subscription is created during donation form processing.
  *
@@ -134,7 +134,7 @@ do_action('givewp_donation_form_processing_subscription_created', $subscription,
 
 ### `givewp_donation_form_processing_donor_created`
 
-```
+```php
 /**
  * Fires after a donor is created during donation form processing.
  *
@@ -146,7 +146,7 @@ do_action('givewp_donation_form_processing_donor_created', $donor, $formId);
 
 ### `givewp_donation_form_processing_custom_fields_stored`
 
-```
+```php
 /**
  * Fires after custom fields have been stored/processed
  *
