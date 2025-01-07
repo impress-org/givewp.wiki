@@ -2,6 +2,7 @@
 ### GiveWP Developer Documentation
 * [[Internal APIs|Internal APIs]]
 * [[Donation Form Lifecycle|Donation Form Lifecycle]]
+* [[Payment Gateway API|Payment Gateway API]]
 
 ### Product Development Handbook
 
